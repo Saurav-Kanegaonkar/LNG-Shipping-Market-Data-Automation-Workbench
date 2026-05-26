@@ -1,0 +1,26 @@
+entity_id,entity_name,segment,priority_score,avg_risk_score,avg_quality_score,estimated_impact
+SHI016,Shipping route 16,Strategic,106.46,53.0,78.2,933079
+SHI019,Shipping route 19,Strategic,97.27,51.2,79.6,826295
+SHI022,Shipping route 22,Strategic,93.36,47.5,82.0,814184
+SHI027,Shipping route 27,Watch,90.27,51.7,78.2,717385
+SHI034,Shipping route 34,Core,89.13,50.5,81.1,724929
+SHI004,Shipping route 4,Watch,87.55,50.1,79.9,700364
+SHI033,Shipping route 33,Growth,84.69,47.7,81.3,688408
+SHI015,Shipping route 15,Strategic,83.38,52.4,83.0,636216
+SHI010,Shipping route 10,Growth,82.99,50.5,80.2,634625
+SHI028,Shipping route 28,Strategic,82.11,49.0,80.7,638151
+SHI025,Shipping route 25,Core,81.50,50.7,80.1,612303
+SHI012,Shipping route 12,Growth,81.09,50.6,79.5,604473
+SHI031,Shipping route 31,Watch,80.03,52.6,81.5,581168
+SHI008,Shipping route 8,Watch,79.90,50.9,80.6,589735
+SHI009,Shipping route 9,Growth,79.67,51.2,81.5,587807
+SHI003,Shipping route 3,Watch,78.51,50.8,82.5,580251
+SHI014,Shipping route 14,Growth,78.43,45.5,81.7,621297
+SHI035,Shipping route 35,Growth,78.30,48.4,80.3,587807
+SHI001,Shipping route 1,Growth,78.25,52.0,81.5,561359
+SHI011,Shipping route 11,Strategic,77.28,48.9,80.6,570291
+SHI002,Shipping route 2,Strategic,76.57,51.4,81.0,540462
+SHI026,Shipping route 26,Core,76.21,50.1,80.1,542608
+SHI018,Shipping route 18,Watch,75.68,51.8,80.8,524044
+SHI023,Shipping route 23,Watch,72.99,50.0,80.1,498686
+SHI024,Shipping route 24,Core,72.81,50.1,80.9,499169

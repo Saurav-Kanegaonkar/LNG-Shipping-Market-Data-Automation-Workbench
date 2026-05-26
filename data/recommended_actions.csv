@@ -1,0 +1,221 @@
+action_id,entity_id,action_type,effort_hours,expected_lift_pct,status
+ACT0001,SHI031,prioritize,28,14.3,Complete
+ACT0002,SHI018,monitor,10,18.0,Ready
+ACT0003,SHI007,monitor,12,2.1,Ready
+ACT0004,SHI002,validate,5,23.0,In Review
+ACT0005,SHI034,automate,36,3.0,Proposed
+ACT0006,SHI032,automate,14,23.2,Proposed
+ACT0007,SHI011,automate,18,23.9,Proposed
+ACT0008,SHI015,automate,17,9.1,In Review
+ACT0009,SHI018,automate,2,16.6,In Review
+ACT0010,SHI031,automate,29,6.9,Proposed
+ACT0011,SHI006,escalate,43,10.1,Ready
+ACT0012,SHI017,document,37,16.5,Proposed
+ACT0013,SHI018,document,18,19.0,Proposed
+ACT0014,SHI012,document,31,7.3,Ready
+ACT0015,SHI008,escalate,38,13.5,Ready
+ACT0016,SHI005,document,2,10.1,Ready
+ACT0017,SHI023,document,11,2.2,Complete
+ACT0018,SHI010,prioritize,31,7.1,Complete
+ACT0019,SHI024,prioritize,42,23.2,Proposed
+ACT0020,SHI002,monitor,17,7.0,Complete
+ACT0021,SHI008,automate,23,6.7,Complete
+ACT0022,SHI005,document,36,18.4,In Review
+ACT0023,SHI006,document,17,22.7,Complete
+ACT0024,SHI007,escalate,15,16.2,Proposed
+ACT0025,SHI028,monitor,40,4.2,Ready
+ACT0026,SHI011,document,29,7.0,Complete
+ACT0027,SHI023,validate,3,14.7,Complete
+ACT0028,SHI014,escalate,18,23.9,Proposed
+ACT0029,SHI034,prioritize,15,17.7,In Review
+ACT0030,SHI020,monitor,8,13.0,Ready
+ACT0031,SHI011,escalate,37,5.9,Ready
+ACT0032,SHI021,document,17,14.0,Complete
+ACT0033,SHI018,prioritize,40,2.2,Complete
+ACT0034,SHI011,escalate,34,16.6,Ready
+ACT0035,SHI033,escalate,11,17.3,Proposed
+ACT0036,SHI011,monitor,30,12.9,Ready
+ACT0037,SHI003,escalate,19,5.9,Ready
+ACT0038,SHI004,prioritize,24,7.4,Proposed
+ACT0039,SHI026,validate,37,13.5,Ready
+ACT0040,SHI005,document,35,5.0,Complete
+ACT0041,SHI034,escalate,31,12.5,Ready
+ACT0042,SHI012,escalate,13,13.5,Complete
+ACT0043,SHI019,automate,27,4.0,Complete
+ACT0044,SHI007,escalate,28,5.2,In Review
+ACT0045,SHI018,automate,10,17.6,Complete
+ACT0046,SHI015,prioritize,4,10.3,Complete
+ACT0047,SHI011,escalate,3,23.7,Ready
+ACT0048,SHI004,monitor,37,13.4,Proposed
+ACT0049,SHI025,monitor,35,15.8,Proposed
+ACT0050,SHI033,validate,39,5.2,Complete
+ACT0051,SHI020,validate,20,12.6,Complete
+ACT0052,SHI033,validate,9,17.8,In Review
+ACT0053,SHI024,automate,37,21.0,Ready
+ACT0054,SHI017,escalate,34,6.6,Proposed
+ACT0055,SHI006,monitor,14,18.6,In Review
+ACT0056,SHI033,monitor,19,22.7,Proposed
+ACT0057,SHI028,escalate,40,6.9,Complete
+ACT0058,SHI034,monitor,7,11.1,Complete
+ACT0059,SHI028,document,26,6.9,Ready
+ACT0060,SHI009,automate,27,16.3,Complete
+ACT0061,SHI008,validate,5,11.0,In Review
+ACT0062,SHI023,escalate,39,13.4,Complete
+ACT0063,SHI007,escalate,7,16.6,Ready
+ACT0064,SHI029,automate,14,19.0,In Review
+ACT0065,SHI002,document,41,12.7,Ready
+ACT0066,SHI024,document,40,6.4,Proposed
+ACT0067,SHI014,validate,13,4.5,Proposed
+ACT0068,SHI035,document,23,5.5,Ready
+ACT0069,SHI027,document,38,17.6,Complete
+ACT0070,SHI007,prioritize,23,11.5,Ready
+ACT0071,SHI004,validate,12,18.6,Proposed
+ACT0072,SHI031,validate,12,8.0,Complete
+ACT0073,SHI003,prioritize,36,12.8,Complete
+ACT0074,SHI025,validate,43,5.6,Proposed
+ACT0075,SHI007,prioritize,8,6.4,Complete
+ACT0076,SHI016,validate,35,5.4,Complete
+ACT0077,SHI033,prioritize,41,15.7,Ready
+ACT0078,SHI006,prioritize,42,15.9,Ready
+ACT0079,SHI024,automate,24,22.0,Complete
+ACT0080,SHI022,prioritize,17,5.4,Proposed
+ACT0081,SHI035,prioritize,2,4.0,Complete
+ACT0082,SHI003,prioritize,26,20.2,Ready
+ACT0083,SHI034,monitor,30,17.5,In Review
+ACT0084,SHI029,escalate,31,23.5,Proposed
+ACT0085,SHI030,prioritize,40,23.7,In Review
+ACT0086,SHI012,monitor,31,20.0,Proposed
+ACT0087,SHI009,validate,19,13.5,Ready
+ACT0088,SHI010,monitor,20,2.0,In Review
+ACT0089,SHI029,prioritize,5,12.0,Ready
+ACT0090,SHI021,prioritize,2,2.3,Ready
+ACT0091,SHI005,automate,36,23.3,Ready
+ACT0092,SHI024,validate,41,23.1,Complete
+ACT0093,SHI036,automate,23,16.4,Complete
+ACT0094,SHI035,document,31,14.5,Proposed
+ACT0095,SHI025,automate,15,7.3,Complete
+ACT0096,SHI021,escalate,13,11.8,In Review
+ACT0097,SHI013,escalate,34,4.7,Proposed
+ACT0098,SHI024,escalate,27,13.9,Proposed
+ACT0099,SHI036,document,43,12.9,Proposed
+ACT0100,SHI015,automate,38,19.0,Ready
+ACT0101,SHI006,monitor,14,4.3,Ready
+ACT0102,SHI034,monitor,25,11.6,In Review
+ACT0103,SHI026,escalate,33,19.2,Ready
+ACT0104,SHI031,monitor,9,6.5,Ready
+ACT0105,SHI036,document,12,16.2,Complete
+ACT0106,SHI034,escalate,8,8.0,Ready
+ACT0107,SHI036,document,20,2.6,Ready
+ACT0108,SHI004,validate,35,15.1,In Review
+ACT0109,SHI029,escalate,26,15.2,In Review
+ACT0110,SHI029,monitor,43,10.5,Ready
+ACT0111,SHI003,document,17,19.4,Complete
+ACT0112,SHI009,validate,24,21.9,In Review
+ACT0113,SHI034,monitor,32,19.2,Complete
+ACT0114,SHI016,prioritize,8,12.0,Ready
+ACT0115,SHI009,validate,39,17.2,In Review
+ACT0116,SHI027,document,8,5.0,Complete
+ACT0117,SHI029,monitor,34,22.3,Proposed
+ACT0118,SHI029,validate,41,14.8,Ready
+ACT0119,SHI030,automate,26,19.1,In Review
+ACT0120,SHI032,escalate,18,17.9,Ready
+ACT0121,SHI035,automate,17,7.4,Proposed
+ACT0122,SHI004,document,16,10.3,Proposed
+ACT0123,SHI029,automate,18,6.9,In Review
+ACT0124,SHI016,document,3,10.3,In Review
+ACT0125,SHI015,automate,34,16.7,Ready
+ACT0126,SHI005,prioritize,18,10.8,Proposed
+ACT0127,SHI001,prioritize,18,4.5,Ready
+ACT0128,SHI036,automate,43,20.7,Complete
+ACT0129,SHI005,document,26,3.4,Proposed
+ACT0130,SHI002,escalate,5,9.5,In Review
+ACT0131,SHI026,document,28,7.2,Ready
+ACT0132,SHI032,document,20,7.3,In Review
+ACT0133,SHI025,monitor,7,3.8,Ready
+ACT0134,SHI007,document,24,20.7,Proposed
+ACT0135,SHI020,prioritize,24,3.9,In Review
+ACT0136,SHI019,validate,28,18.3,Complete
+ACT0137,SHI009,prioritize,22,11.0,Proposed
+ACT0138,SHI011,prioritize,41,22.7,Complete
+ACT0139,SHI030,automate,23,14.3,In Review
+ACT0140,SHI013,validate,42,23.3,Complete
+ACT0141,SHI033,escalate,41,12.8,Proposed
+ACT0142,SHI031,prioritize,28,7.4,Proposed
+ACT0143,SHI023,automate,43,2.3,Proposed
+ACT0144,SHI008,validate,17,6.7,In Review
+ACT0145,SHI006,escalate,39,4.2,In Review
+ACT0146,SHI011,escalate,11,16.7,In Review
+ACT0147,SHI017,validate,42,16.3,Proposed
+ACT0148,SHI020,automate,10,10.4,Proposed
+ACT0149,SHI027,validate,32,8.3,In Review
+ACT0150,SHI030,automate,16,6.3,Ready
+ACT0151,SHI005,document,31,11.7,In Review
+ACT0152,SHI011,prioritize,39,9.3,Ready
+ACT0153,SHI027,document,14,14.5,Proposed
+ACT0154,SHI019,validate,39,20.1,In Review
+ACT0155,SHI001,escalate,11,2.7,Proposed
+ACT0156,SHI023,validate,19,22.5,Ready
+ACT0157,SHI011,automate,37,11.7,Complete
+ACT0158,SHI006,automate,33,22.9,Proposed
+ACT0159,SHI023,document,32,9.9,Proposed
+ACT0160,SHI028,escalate,15,4.4,Proposed
+ACT0161,SHI003,escalate,26,12.2,Complete
+ACT0162,SHI007,monitor,37,17.6,In Review
+ACT0163,SHI003,prioritize,11,20.6,Ready
+ACT0164,SHI010,validate,14,14.2,Proposed
+ACT0165,SHI032,escalate,5,16.0,In Review
+ACT0166,SHI021,prioritize,36,23.8,In Review
+ACT0167,SHI019,document,29,13.7,Complete
+ACT0168,SHI008,validate,15,2.6,In Review
+ACT0169,SHI029,monitor,27,18.6,In Review
+ACT0170,SHI006,document,9,6.3,Ready
+ACT0171,SHI026,automate,26,11.2,Proposed
+ACT0172,SHI024,escalate,25,9.2,In Review
+ACT0173,SHI025,monitor,30,22.3,Proposed
+ACT0174,SHI010,monitor,22,23.9,Proposed
+ACT0175,SHI026,validate,12,21.1,Complete
+ACT0176,SHI007,escalate,4,10.2,Proposed
+ACT0177,SHI035,prioritize,23,12.3,Complete
+ACT0178,SHI022,monitor,32,14.2,Ready
+ACT0179,SHI008,monitor,22,22.4,Complete
+ACT0180,SHI028,validate,37,23.9,Ready
+ACT0181,SHI005,prioritize,20,22.7,In Review
+ACT0182,SHI011,escalate,14,3.7,Ready
+ACT0183,SHI007,document,25,20.3,Complete
+ACT0184,SHI007,automate,10,10.3,Proposed
+ACT0185,SHI006,document,42,21.9,Proposed
+ACT0186,SHI001,document,7,15.4,Complete
+ACT0187,SHI003,automate,16,4.2,Proposed
+ACT0188,SHI021,prioritize,26,7.1,In Review
+ACT0189,SHI009,escalate,25,17.8,Proposed
+ACT0190,SHI014,monitor,26,10.1,Ready
+ACT0191,SHI012,escalate,11,23.0,Ready
+ACT0192,SHI003,monitor,13,5.6,In Review
+ACT0193,SHI031,validate,5,13.0,Proposed
+ACT0194,SHI005,document,30,6.6,Ready
+ACT0195,SHI009,automate,21,2.0,Complete
+ACT0196,SHI010,escalate,40,19.0,Complete
+ACT0197,SHI021,prioritize,13,2.4,Ready
+ACT0198,SHI024,document,13,21.0,Ready
+ACT0199,SHI013,validate,8,10.5,Ready
+ACT0200,SHI011,validate,27,13.4,In Review
+ACT0201,SHI006,prioritize,11,5.9,Proposed
+ACT0202,SHI036,monitor,26,2.7,Proposed
+ACT0203,SHI026,validate,4,21.1,Ready
+ACT0204,SHI026,monitor,30,9.3,Proposed
+ACT0205,SHI011,validate,12,8.0,Proposed
+ACT0206,SHI014,monitor,7,16.0,In Review
+ACT0207,SHI003,document,23,13.4,Complete
+ACT0208,SHI013,validate,39,12.7,In Review
+ACT0209,SHI030,document,31,9.0,Proposed
+ACT0210,SHI034,monitor,34,16.3,Complete
+ACT0211,SHI024,escalate,32,2.1,In Review
+ACT0212,SHI028,escalate,22,9.3,In Review
+ACT0213,SHI021,escalate,40,2.6,Ready
+ACT0214,SHI034,escalate,31,9.5,In Review
+ACT0215,SHI032,escalate,41,16.3,Proposed
+ACT0216,SHI005,prioritize,14,18.2,Complete
+ACT0217,SHI023,monitor,5,7.7,Complete
+ACT0218,SHI033,automate,17,22.9,In Review
+ACT0219,SHI011,prioritize,4,18.4,Proposed
+ACT0220,SHI031,monitor,35,12.2,In Review
