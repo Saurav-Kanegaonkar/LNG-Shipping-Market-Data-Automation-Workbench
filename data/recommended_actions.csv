@@ -1,221 +1,261 @@
-action_id,entity_id,action_type,effort_hours,expected_lift_pct,status
-ACT0001,SHI031,prioritize,28,14.3,Complete
-ACT0002,SHI018,monitor,10,18.0,Ready
-ACT0003,SHI007,monitor,12,2.1,Ready
-ACT0004,SHI002,validate,5,23.0,In Review
-ACT0005,SHI034,automate,36,3.0,Proposed
-ACT0006,SHI032,automate,14,23.2,Proposed
-ACT0007,SHI011,automate,18,23.9,Proposed
-ACT0008,SHI015,automate,17,9.1,In Review
-ACT0009,SHI018,automate,2,16.6,In Review
-ACT0010,SHI031,automate,29,6.9,Proposed
-ACT0011,SHI006,escalate,43,10.1,Ready
-ACT0012,SHI017,document,37,16.5,Proposed
-ACT0013,SHI018,document,18,19.0,Proposed
-ACT0014,SHI012,document,31,7.3,Ready
-ACT0015,SHI008,escalate,38,13.5,Ready
-ACT0016,SHI005,document,2,10.1,Ready
-ACT0017,SHI023,document,11,2.2,Complete
-ACT0018,SHI010,prioritize,31,7.1,Complete
-ACT0019,SHI024,prioritize,42,23.2,Proposed
-ACT0020,SHI002,monitor,17,7.0,Complete
-ACT0021,SHI008,automate,23,6.7,Complete
-ACT0022,SHI005,document,36,18.4,In Review
-ACT0023,SHI006,document,17,22.7,Complete
-ACT0024,SHI007,escalate,15,16.2,Proposed
-ACT0025,SHI028,monitor,40,4.2,Ready
-ACT0026,SHI011,document,29,7.0,Complete
-ACT0027,SHI023,validate,3,14.7,Complete
-ACT0028,SHI014,escalate,18,23.9,Proposed
-ACT0029,SHI034,prioritize,15,17.7,In Review
-ACT0030,SHI020,monitor,8,13.0,Ready
-ACT0031,SHI011,escalate,37,5.9,Ready
-ACT0032,SHI021,document,17,14.0,Complete
-ACT0033,SHI018,prioritize,40,2.2,Complete
-ACT0034,SHI011,escalate,34,16.6,Ready
-ACT0035,SHI033,escalate,11,17.3,Proposed
-ACT0036,SHI011,monitor,30,12.9,Ready
-ACT0037,SHI003,escalate,19,5.9,Ready
-ACT0038,SHI004,prioritize,24,7.4,Proposed
-ACT0039,SHI026,validate,37,13.5,Ready
-ACT0040,SHI005,document,35,5.0,Complete
-ACT0041,SHI034,escalate,31,12.5,Ready
-ACT0042,SHI012,escalate,13,13.5,Complete
-ACT0043,SHI019,automate,27,4.0,Complete
-ACT0044,SHI007,escalate,28,5.2,In Review
-ACT0045,SHI018,automate,10,17.6,Complete
-ACT0046,SHI015,prioritize,4,10.3,Complete
-ACT0047,SHI011,escalate,3,23.7,Ready
-ACT0048,SHI004,monitor,37,13.4,Proposed
-ACT0049,SHI025,monitor,35,15.8,Proposed
-ACT0050,SHI033,validate,39,5.2,Complete
-ACT0051,SHI020,validate,20,12.6,Complete
-ACT0052,SHI033,validate,9,17.8,In Review
-ACT0053,SHI024,automate,37,21.0,Ready
-ACT0054,SHI017,escalate,34,6.6,Proposed
-ACT0055,SHI006,monitor,14,18.6,In Review
-ACT0056,SHI033,monitor,19,22.7,Proposed
-ACT0057,SHI028,escalate,40,6.9,Complete
-ACT0058,SHI034,monitor,7,11.1,Complete
-ACT0059,SHI028,document,26,6.9,Ready
-ACT0060,SHI009,automate,27,16.3,Complete
-ACT0061,SHI008,validate,5,11.0,In Review
-ACT0062,SHI023,escalate,39,13.4,Complete
-ACT0063,SHI007,escalate,7,16.6,Ready
-ACT0064,SHI029,automate,14,19.0,In Review
-ACT0065,SHI002,document,41,12.7,Ready
-ACT0066,SHI024,document,40,6.4,Proposed
-ACT0067,SHI014,validate,13,4.5,Proposed
-ACT0068,SHI035,document,23,5.5,Ready
-ACT0069,SHI027,document,38,17.6,Complete
-ACT0070,SHI007,prioritize,23,11.5,Ready
-ACT0071,SHI004,validate,12,18.6,Proposed
-ACT0072,SHI031,validate,12,8.0,Complete
-ACT0073,SHI003,prioritize,36,12.8,Complete
-ACT0074,SHI025,validate,43,5.6,Proposed
-ACT0075,SHI007,prioritize,8,6.4,Complete
-ACT0076,SHI016,validate,35,5.4,Complete
-ACT0077,SHI033,prioritize,41,15.7,Ready
-ACT0078,SHI006,prioritize,42,15.9,Ready
-ACT0079,SHI024,automate,24,22.0,Complete
-ACT0080,SHI022,prioritize,17,5.4,Proposed
-ACT0081,SHI035,prioritize,2,4.0,Complete
-ACT0082,SHI003,prioritize,26,20.2,Ready
-ACT0083,SHI034,monitor,30,17.5,In Review
-ACT0084,SHI029,escalate,31,23.5,Proposed
-ACT0085,SHI030,prioritize,40,23.7,In Review
-ACT0086,SHI012,monitor,31,20.0,Proposed
-ACT0087,SHI009,validate,19,13.5,Ready
-ACT0088,SHI010,monitor,20,2.0,In Review
-ACT0089,SHI029,prioritize,5,12.0,Ready
-ACT0090,SHI021,prioritize,2,2.3,Ready
-ACT0091,SHI005,automate,36,23.3,Ready
-ACT0092,SHI024,validate,41,23.1,Complete
-ACT0093,SHI036,automate,23,16.4,Complete
-ACT0094,SHI035,document,31,14.5,Proposed
-ACT0095,SHI025,automate,15,7.3,Complete
-ACT0096,SHI021,escalate,13,11.8,In Review
-ACT0097,SHI013,escalate,34,4.7,Proposed
-ACT0098,SHI024,escalate,27,13.9,Proposed
-ACT0099,SHI036,document,43,12.9,Proposed
-ACT0100,SHI015,automate,38,19.0,Ready
-ACT0101,SHI006,monitor,14,4.3,Ready
-ACT0102,SHI034,monitor,25,11.6,In Review
-ACT0103,SHI026,escalate,33,19.2,Ready
-ACT0104,SHI031,monitor,9,6.5,Ready
-ACT0105,SHI036,document,12,16.2,Complete
-ACT0106,SHI034,escalate,8,8.0,Ready
-ACT0107,SHI036,document,20,2.6,Ready
-ACT0108,SHI004,validate,35,15.1,In Review
-ACT0109,SHI029,escalate,26,15.2,In Review
-ACT0110,SHI029,monitor,43,10.5,Ready
-ACT0111,SHI003,document,17,19.4,Complete
-ACT0112,SHI009,validate,24,21.9,In Review
-ACT0113,SHI034,monitor,32,19.2,Complete
-ACT0114,SHI016,prioritize,8,12.0,Ready
-ACT0115,SHI009,validate,39,17.2,In Review
-ACT0116,SHI027,document,8,5.0,Complete
-ACT0117,SHI029,monitor,34,22.3,Proposed
-ACT0118,SHI029,validate,41,14.8,Ready
-ACT0119,SHI030,automate,26,19.1,In Review
-ACT0120,SHI032,escalate,18,17.9,Ready
-ACT0121,SHI035,automate,17,7.4,Proposed
-ACT0122,SHI004,document,16,10.3,Proposed
-ACT0123,SHI029,automate,18,6.9,In Review
-ACT0124,SHI016,document,3,10.3,In Review
-ACT0125,SHI015,automate,34,16.7,Ready
-ACT0126,SHI005,prioritize,18,10.8,Proposed
-ACT0127,SHI001,prioritize,18,4.5,Ready
-ACT0128,SHI036,automate,43,20.7,Complete
-ACT0129,SHI005,document,26,3.4,Proposed
-ACT0130,SHI002,escalate,5,9.5,In Review
-ACT0131,SHI026,document,28,7.2,Ready
-ACT0132,SHI032,document,20,7.3,In Review
-ACT0133,SHI025,monitor,7,3.8,Ready
-ACT0134,SHI007,document,24,20.7,Proposed
-ACT0135,SHI020,prioritize,24,3.9,In Review
-ACT0136,SHI019,validate,28,18.3,Complete
-ACT0137,SHI009,prioritize,22,11.0,Proposed
-ACT0138,SHI011,prioritize,41,22.7,Complete
-ACT0139,SHI030,automate,23,14.3,In Review
-ACT0140,SHI013,validate,42,23.3,Complete
-ACT0141,SHI033,escalate,41,12.8,Proposed
-ACT0142,SHI031,prioritize,28,7.4,Proposed
-ACT0143,SHI023,automate,43,2.3,Proposed
-ACT0144,SHI008,validate,17,6.7,In Review
-ACT0145,SHI006,escalate,39,4.2,In Review
-ACT0146,SHI011,escalate,11,16.7,In Review
-ACT0147,SHI017,validate,42,16.3,Proposed
-ACT0148,SHI020,automate,10,10.4,Proposed
-ACT0149,SHI027,validate,32,8.3,In Review
-ACT0150,SHI030,automate,16,6.3,Ready
-ACT0151,SHI005,document,31,11.7,In Review
-ACT0152,SHI011,prioritize,39,9.3,Ready
-ACT0153,SHI027,document,14,14.5,Proposed
-ACT0154,SHI019,validate,39,20.1,In Review
-ACT0155,SHI001,escalate,11,2.7,Proposed
-ACT0156,SHI023,validate,19,22.5,Ready
-ACT0157,SHI011,automate,37,11.7,Complete
-ACT0158,SHI006,automate,33,22.9,Proposed
-ACT0159,SHI023,document,32,9.9,Proposed
-ACT0160,SHI028,escalate,15,4.4,Proposed
-ACT0161,SHI003,escalate,26,12.2,Complete
-ACT0162,SHI007,monitor,37,17.6,In Review
-ACT0163,SHI003,prioritize,11,20.6,Ready
-ACT0164,SHI010,validate,14,14.2,Proposed
-ACT0165,SHI032,escalate,5,16.0,In Review
-ACT0166,SHI021,prioritize,36,23.8,In Review
-ACT0167,SHI019,document,29,13.7,Complete
-ACT0168,SHI008,validate,15,2.6,In Review
-ACT0169,SHI029,monitor,27,18.6,In Review
-ACT0170,SHI006,document,9,6.3,Ready
-ACT0171,SHI026,automate,26,11.2,Proposed
-ACT0172,SHI024,escalate,25,9.2,In Review
-ACT0173,SHI025,monitor,30,22.3,Proposed
-ACT0174,SHI010,monitor,22,23.9,Proposed
-ACT0175,SHI026,validate,12,21.1,Complete
-ACT0176,SHI007,escalate,4,10.2,Proposed
-ACT0177,SHI035,prioritize,23,12.3,Complete
-ACT0178,SHI022,monitor,32,14.2,Ready
-ACT0179,SHI008,monitor,22,22.4,Complete
-ACT0180,SHI028,validate,37,23.9,Ready
-ACT0181,SHI005,prioritize,20,22.7,In Review
-ACT0182,SHI011,escalate,14,3.7,Ready
-ACT0183,SHI007,document,25,20.3,Complete
-ACT0184,SHI007,automate,10,10.3,Proposed
-ACT0185,SHI006,document,42,21.9,Proposed
-ACT0186,SHI001,document,7,15.4,Complete
-ACT0187,SHI003,automate,16,4.2,Proposed
-ACT0188,SHI021,prioritize,26,7.1,In Review
-ACT0189,SHI009,escalate,25,17.8,Proposed
-ACT0190,SHI014,monitor,26,10.1,Ready
-ACT0191,SHI012,escalate,11,23.0,Ready
-ACT0192,SHI003,monitor,13,5.6,In Review
-ACT0193,SHI031,validate,5,13.0,Proposed
-ACT0194,SHI005,document,30,6.6,Ready
-ACT0195,SHI009,automate,21,2.0,Complete
-ACT0196,SHI010,escalate,40,19.0,Complete
-ACT0197,SHI021,prioritize,13,2.4,Ready
-ACT0198,SHI024,document,13,21.0,Ready
-ACT0199,SHI013,validate,8,10.5,Ready
-ACT0200,SHI011,validate,27,13.4,In Review
-ACT0201,SHI006,prioritize,11,5.9,Proposed
-ACT0202,SHI036,monitor,26,2.7,Proposed
-ACT0203,SHI026,validate,4,21.1,Ready
-ACT0204,SHI026,monitor,30,9.3,Proposed
-ACT0205,SHI011,validate,12,8.0,Proposed
-ACT0206,SHI014,monitor,7,16.0,In Review
-ACT0207,SHI003,document,23,13.4,Complete
-ACT0208,SHI013,validate,39,12.7,In Review
-ACT0209,SHI030,document,31,9.0,Proposed
-ACT0210,SHI034,monitor,34,16.3,Complete
-ACT0211,SHI024,escalate,32,2.1,In Review
-ACT0212,SHI028,escalate,22,9.3,In Review
-ACT0213,SHI021,escalate,40,2.6,Ready
-ACT0214,SHI034,escalate,31,9.5,In Review
-ACT0215,SHI032,escalate,41,16.3,Proposed
-ACT0216,SHI005,prioritize,14,18.2,Complete
-ACT0217,SHI023,monitor,5,7.7,Complete
-ACT0218,SHI033,automate,17,22.9,In Review
-ACT0219,SHI011,prioritize,4,18.4,Proposed
-ACT0220,SHI031,monitor,35,12.2,In Review
+action_id,entity_id,action_type,owner,effort_hours,expected_lift_pct,status
+ACT0001,LNG011,refresh Tableau extract,Tableau Owner,11,9.5,Ready
+ACT0002,LNG028,publish daily note,Database Steward,33,5.6,In Review
+ACT0003,LNG015,document metric definition,Data Analyst,27,5.2,In Review
+ACT0004,LNG033,document metric definition,Tableau Owner,11,13.3,Complete
+ACT0005,LNG033,refresh Tableau extract,Market Editor,17,10.0,Ready
+ACT0006,LNG007,repair SQL model,Market Editor,32,9.8,Ready
+ACT0007,LNG012,document metric definition,Database Steward,18,12.9,Queued
+ACT0008,LNG002,validate source,Market Editor,31,6.3,In Review
+ACT0009,LNG021,document metric definition,Database Steward,10,9.2,Ready
+ACT0010,LNG036,publish daily note,Data Analyst,30,6.6,Complete
+ACT0011,LNG002,refresh Tableau extract,Data Analyst,20,15.6,Queued
+ACT0012,LNG012,document metric definition,Database Steward,33,11.5,Complete
+ACT0013,LNG014,publish daily note,Market Editor,4,12.4,Ready
+ACT0014,LNG023,validate source,Database Steward,28,5.9,Queued
+ACT0015,LNG032,publish daily note,Data Analyst,3,12.8,In Review
+ACT0016,LNG002,document metric definition,Tableau Owner,5,6.7,Queued
+ACT0017,LNG004,document metric definition,Market Editor,6,9.9,In Review
+ACT0018,LNG033,validate source,Tableau Owner,25,11.0,Complete
+ACT0019,LNG019,repair SQL model,Data Analyst,7,3.6,Queued
+ACT0020,LNG017,automate pull,Data Analyst,29,12.8,In Review
+ACT0021,LNG024,validate source,Data Analyst,14,3.9,In Review
+ACT0022,LNG006,refresh Tableau extract,Data Analyst,10,6.3,Queued
+ACT0023,LNG020,refresh Tableau extract,Data Analyst,16,5.8,Ready
+ACT0024,LNG006,publish daily note,Tableau Owner,31,15.0,In Review
+ACT0025,LNG006,validate source,Data Analyst,33,7.0,Complete
+ACT0026,LNG003,repair SQL model,Database Steward,15,13.5,Ready
+ACT0027,LNG013,document metric definition,Market Editor,9,8.5,Complete
+ACT0028,LNG021,validate source,Database Steward,18,16.7,Ready
+ACT0029,LNG013,refresh Tableau extract,Database Steward,6,13.0,In Review
+ACT0030,LNG024,publish daily note,Tableau Owner,33,17.8,Queued
+ACT0031,LNG021,validate source,Database Steward,23,11.6,Ready
+ACT0032,LNG009,publish daily note,Data Analyst,3,19.6,Ready
+ACT0033,LNG030,refresh Tableau extract,Market Editor,5,12.2,In Review
+ACT0034,LNG006,validate source,Data Analyst,10,2.8,Ready
+ACT0035,LNG010,validate source,Data Analyst,35,13.8,Queued
+ACT0036,LNG026,validate source,Database Steward,4,14.8,In Review
+ACT0037,LNG034,refresh Tableau extract,Data Analyst,25,15.7,In Review
+ACT0038,LNG032,publish daily note,Tableau Owner,19,15.1,Ready
+ACT0039,LNG004,repair SQL model,Database Steward,17,12.5,Queued
+ACT0040,LNG028,document metric definition,Market Editor,12,7.1,Queued
+ACT0041,LNG030,document metric definition,Tableau Owner,31,13.2,Ready
+ACT0042,LNG003,automate pull,Data Analyst,27,19.4,Queued
+ACT0043,LNG012,refresh Tableau extract,Tableau Owner,22,14.9,In Review
+ACT0044,LNG006,document metric definition,Tableau Owner,36,6.9,In Review
+ACT0045,LNG033,publish daily note,Market Editor,19,16.9,Queued
+ACT0046,LNG029,repair SQL model,Market Editor,25,6.0,Complete
+ACT0047,LNG005,refresh Tableau extract,Database Steward,5,14.6,In Review
+ACT0048,LNG020,repair SQL model,Market Editor,19,17.6,Queued
+ACT0049,LNG015,document metric definition,Data Analyst,31,15.9,Queued
+ACT0050,LNG004,refresh Tableau extract,Database Steward,24,8.5,Ready
+ACT0051,LNG030,refresh Tableau extract,Data Analyst,22,2.9,In Review
+ACT0052,LNG014,document metric definition,Market Editor,19,14.7,Queued
+ACT0053,LNG002,validate source,Database Steward,13,9.9,In Review
+ACT0054,LNG022,automate pull,Tableau Owner,15,24.7,In Review
+ACT0055,LNG006,repair SQL model,Market Editor,7,14.4,Ready
+ACT0056,LNG028,publish daily note,Data Analyst,28,1.5,Queued
+ACT0057,LNG027,validate source,Database Steward,8,24.7,Complete
+ACT0058,LNG033,refresh Tableau extract,Market Editor,31,13.1,Queued
+ACT0059,LNG009,document metric definition,Market Editor,26,14.5,Queued
+ACT0060,LNG014,refresh Tableau extract,Tableau Owner,24,7.2,Queued
+ACT0061,LNG003,document metric definition,Data Analyst,22,10.1,Queued
+ACT0062,LNG036,publish daily note,Market Editor,15,3.9,Queued
+ACT0063,LNG025,publish daily note,Tableau Owner,4,1.5,In Review
+ACT0064,LNG026,validate source,Database Steward,11,8.5,Queued
+ACT0065,LNG015,automate pull,Market Editor,17,20.9,Ready
+ACT0066,LNG002,publish daily note,Data Analyst,9,7.7,Queued
+ACT0067,LNG034,document metric definition,Data Analyst,34,1.5,In Review
+ACT0068,LNG033,document metric definition,Market Editor,17,10.1,Complete
+ACT0069,LNG018,repair SQL model,Tableau Owner,7,14.4,In Review
+ACT0070,LNG006,refresh Tableau extract,Market Editor,16,17.6,Queued
+ACT0071,LNG036,refresh Tableau extract,Tableau Owner,9,9.4,Ready
+ACT0072,LNG023,validate source,Tableau Owner,32,17.5,Ready
+ACT0073,LNG009,validate source,Data Analyst,15,3.0,Queued
+ACT0074,LNG004,publish daily note,Database Steward,35,5.7,In Review
+ACT0075,LNG022,repair SQL model,Tableau Owner,3,16.2,In Review
+ACT0076,LNG025,document metric definition,Market Editor,6,12.5,In Review
+ACT0077,LNG029,automate pull,Market Editor,16,19.6,Complete
+ACT0078,LNG031,repair SQL model,Tableau Owner,8,11.5,Queued
+ACT0079,LNG006,publish daily note,Database Steward,17,14.3,Queued
+ACT0080,LNG018,refresh Tableau extract,Tableau Owner,13,15.4,Queued
+ACT0081,LNG027,repair SQL model,Database Steward,24,17.5,Queued
+ACT0082,LNG032,publish daily note,Data Analyst,15,14.6,Queued
+ACT0083,LNG005,repair SQL model,Tableau Owner,28,17.8,Queued
+ACT0084,LNG025,repair SQL model,Data Analyst,4,12.7,Ready
+ACT0085,LNG010,repair SQL model,Tableau Owner,29,7.2,Complete
+ACT0086,LNG028,automate pull,Market Editor,31,8.8,Queued
+ACT0087,LNG036,publish daily note,Data Analyst,33,6.6,Ready
+ACT0088,LNG020,publish daily note,Tableau Owner,10,12.2,In Review
+ACT0089,LNG013,publish daily note,Market Editor,20,11.2,In Review
+ACT0090,LNG011,publish daily note,Database Steward,25,11.0,Complete
+ACT0091,LNG012,refresh Tableau extract,Tableau Owner,17,16.1,In Review
+ACT0092,LNG030,repair SQL model,Tableau Owner,19,8.7,Queued
+ACT0093,LNG017,validate source,Market Editor,17,12.8,In Review
+ACT0094,LNG024,refresh Tableau extract,Tableau Owner,25,4.3,Ready
+ACT0095,LNG020,document metric definition,Tableau Owner,13,12.2,In Review
+ACT0096,LNG022,repair SQL model,Database Steward,19,13.1,Complete
+ACT0097,LNG023,refresh Tableau extract,Data Analyst,15,1.5,Ready
+ACT0098,LNG036,document metric definition,Database Steward,32,1.8,Queued
+ACT0099,LNG011,publish daily note,Tableau Owner,6,10.9,Complete
+ACT0100,LNG010,refresh Tableau extract,Data Analyst,31,15.5,Queued
+ACT0101,LNG023,document metric definition,Tableau Owner,36,12.3,Ready
+ACT0102,LNG009,refresh Tableau extract,Market Editor,32,19.4,In Review
+ACT0103,LNG020,repair SQL model,Tableau Owner,14,12.1,Queued
+ACT0104,LNG035,validate source,Database Steward,22,9.7,In Review
+ACT0105,LNG025,document metric definition,Market Editor,5,5.7,Complete
+ACT0106,LNG017,document metric definition,Database Steward,14,10.0,Ready
+ACT0107,LNG029,publish daily note,Database Steward,9,16.1,Ready
+ACT0108,LNG035,validate source,Database Steward,24,15.3,Ready
+ACT0109,LNG026,automate pull,Database Steward,7,17.3,Queued
+ACT0110,LNG016,document metric definition,Database Steward,36,7.7,Ready
+ACT0111,LNG019,validate source,Data Analyst,16,17.4,In Review
+ACT0112,LNG027,document metric definition,Database Steward,10,7.5,Ready
+ACT0113,LNG026,refresh Tableau extract,Database Steward,36,10.2,In Review
+ACT0114,LNG026,automate pull,Market Editor,7,9.7,Ready
+ACT0115,LNG030,refresh Tableau extract,Database Steward,14,16.0,In Review
+ACT0116,LNG030,validate source,Database Steward,28,16.1,Ready
+ACT0117,LNG018,refresh Tableau extract,Database Steward,25,8.6,In Review
+ACT0118,LNG012,automate pull,Market Editor,23,18.2,In Review
+ACT0119,LNG004,validate source,Database Steward,15,10.9,Ready
+ACT0120,LNG022,repair SQL model,Tableau Owner,11,13.5,In Review
+ACT0121,LNG007,validate source,Market Editor,25,16.2,Queued
+ACT0122,LNG005,refresh Tableau extract,Tableau Owner,10,6.8,Ready
+ACT0123,LNG006,refresh Tableau extract,Database Steward,3,10.3,In Review
+ACT0124,LNG028,document metric definition,Data Analyst,15,11.9,Ready
+ACT0125,LNG026,repair SQL model,Database Steward,23,11.6,Complete
+ACT0126,LNG011,repair SQL model,Data Analyst,23,15.1,Queued
+ACT0127,LNG024,automate pull,Market Editor,18,14.4,Queued
+ACT0128,LNG006,validate source,Market Editor,9,3.0,Ready
+ACT0129,LNG020,document metric definition,Data Analyst,28,2.5,Ready
+ACT0130,LNG023,refresh Tableau extract,Database Steward,31,14.3,Ready
+ACT0131,LNG007,document metric definition,Market Editor,33,17.3,In Review
+ACT0132,LNG013,automate pull,Data Analyst,5,17.6,Complete
+ACT0133,LNG014,repair SQL model,Market Editor,22,4.7,Queued
+ACT0134,LNG031,refresh Tableau extract,Market Editor,35,18.7,In Review
+ACT0135,LNG028,automate pull,Tableau Owner,29,10.5,Queued
+ACT0136,LNG033,validate source,Database Steward,4,3.8,Complete
+ACT0137,LNG013,automate pull,Market Editor,29,23.4,Queued
+ACT0138,LNG025,document metric definition,Tableau Owner,4,4.3,Ready
+ACT0139,LNG019,automate pull,Market Editor,11,17.6,Ready
+ACT0140,LNG017,automate pull,Data Analyst,24,15.1,In Review
+ACT0141,LNG031,refresh Tableau extract,Market Editor,13,18.2,In Review
+ACT0142,LNG009,validate source,Market Editor,9,14.2,Complete
+ACT0143,LNG014,refresh Tableau extract,Market Editor,12,10.2,In Review
+ACT0144,LNG003,validate source,Data Analyst,26,4.0,Queued
+ACT0145,LNG024,refresh Tableau extract,Database Steward,25,17.4,Ready
+ACT0146,LNG036,validate source,Data Analyst,27,9.2,Complete
+ACT0147,LNG003,repair SQL model,Tableau Owner,4,26.2,Complete
+ACT0148,LNG034,validate source,Market Editor,8,12.1,Ready
+ACT0149,LNG018,automate pull,Database Steward,18,6.9,Ready
+ACT0150,LNG012,validate source,Data Analyst,9,17.6,Complete
+ACT0151,LNG023,repair SQL model,Market Editor,24,4.9,In Review
+ACT0152,LNG031,refresh Tableau extract,Database Steward,9,5.4,Queued
+ACT0153,LNG004,refresh Tableau extract,Database Steward,7,11.9,Queued
+ACT0154,LNG021,document metric definition,Data Analyst,11,16.1,Complete
+ACT0155,LNG024,refresh Tableau extract,Database Steward,22,7.9,Ready
+ACT0156,LNG002,validate source,Data Analyst,29,10.5,Ready
+ACT0157,LNG006,repair SQL model,Database Steward,16,17.2,Ready
+ACT0158,LNG020,repair SQL model,Tableau Owner,15,11.1,Complete
+ACT0159,LNG032,automate pull,Database Steward,11,27.5,Ready
+ACT0160,LNG008,repair SQL model,Tableau Owner,15,15.4,Ready
+ACT0161,LNG002,repair SQL model,Database Steward,17,15.6,Queued
+ACT0162,LNG020,document metric definition,Tableau Owner,4,20.0,Complete
+ACT0163,LNG032,validate source,Tableau Owner,19,5.6,Ready
+ACT0164,LNG007,document metric definition,Market Editor,28,15.2,Ready
+ACT0165,LNG019,validate source,Database Steward,24,17.6,Queued
+ACT0166,LNG019,validate source,Market Editor,8,6.6,In Review
+ACT0167,LNG007,document metric definition,Data Analyst,3,12.3,Queued
+ACT0168,LNG026,publish daily note,Data Analyst,31,19.4,Queued
+ACT0169,LNG024,automate pull,Tableau Owner,7,28.0,Queued
+ACT0170,LNG025,refresh Tableau extract,Tableau Owner,5,10.1,Queued
+ACT0171,LNG013,refresh Tableau extract,Market Editor,19,12.1,Ready
+ACT0172,LNG035,document metric definition,Database Steward,23,12.2,In Review
+ACT0173,LNG013,refresh Tableau extract,Database Steward,5,11.9,In Review
+ACT0174,LNG006,automate pull,Tableau Owner,6,18.6,Complete
+ACT0175,LNG036,publish daily note,Data Analyst,22,7.8,In Review
+ACT0176,LNG034,publish daily note,Market Editor,7,11.0,Ready
+ACT0177,LNG002,document metric definition,Tableau Owner,25,10.5,Ready
+ACT0178,LNG004,document metric definition,Data Analyst,7,8.9,Ready
+ACT0179,LNG025,validate source,Tableau Owner,34,11.8,In Review
+ACT0180,LNG023,repair SQL model,Market Editor,9,11.2,Queued
+ACT0181,LNG017,refresh Tableau extract,Tableau Owner,9,20.3,Queued
+ACT0182,LNG011,repair SQL model,Market Editor,23,12.0,Queued
+ACT0183,LNG025,automate pull,Tableau Owner,23,20.7,Ready
+ACT0184,LNG010,document metric definition,Data Analyst,31,6.6,Ready
+ACT0185,LNG004,refresh Tableau extract,Market Editor,15,10.0,In Review
+ACT0186,LNG007,publish daily note,Data Analyst,30,9.1,Ready
+ACT0187,LNG020,refresh Tableau extract,Data Analyst,17,16.5,In Review
+ACT0188,LNG022,automate pull,Data Analyst,29,25.2,Ready
+ACT0189,LNG025,publish daily note,Data Analyst,22,1.5,Ready
+ACT0190,LNG005,automate pull,Market Editor,16,16.2,Complete
+ACT0191,LNG002,validate source,Tableau Owner,29,1.6,Complete
+ACT0192,LNG025,document metric definition,Market Editor,32,14.4,Ready
+ACT0193,LNG036,document metric definition,Tableau Owner,15,7.9,Ready
+ACT0194,LNG019,publish daily note,Market Editor,13,14.5,Queued
+ACT0195,LNG002,document metric definition,Data Analyst,34,10.9,Ready
+ACT0196,LNG013,refresh Tableau extract,Tableau Owner,3,18.9,Queued
+ACT0197,LNG024,validate source,Database Steward,20,15.6,In Review
+ACT0198,LNG026,automate pull,Database Steward,24,24.2,In Review
+ACT0199,LNG006,validate source,Data Analyst,35,5.3,Complete
+ACT0200,LNG024,refresh Tableau extract,Tableau Owner,8,11.9,Queued
+ACT0201,LNG033,document metric definition,Tableau Owner,8,8.0,In Review
+ACT0202,LNG024,automate pull,Tableau Owner,30,21.1,Ready
+ACT0203,LNG021,automate pull,Tableau Owner,11,20.5,Ready
+ACT0204,LNG034,publish daily note,Data Analyst,13,13.6,Queued
+ACT0205,LNG002,automate pull,Market Editor,7,13.7,In Review
+ACT0206,LNG007,document metric definition,Tableau Owner,18,6.7,Ready
+ACT0207,LNG020,document metric definition,Data Analyst,24,15.1,Complete
+ACT0208,LNG016,validate source,Tableau Owner,21,5.9,Complete
+ACT0209,LNG025,automate pull,Market Editor,26,18.1,Ready
+ACT0210,LNG005,automate pull,Data Analyst,4,21.3,Ready
+ACT0211,LNG014,validate source,Market Editor,21,2.3,Ready
+ACT0212,LNG016,publish daily note,Data Analyst,33,16.3,Complete
+ACT0213,LNG024,repair SQL model,Database Steward,11,10.7,Ready
+ACT0214,LNG009,publish daily note,Tableau Owner,6,1.5,In Review
+ACT0215,LNG026,refresh Tableau extract,Database Steward,33,4.7,Queued
+ACT0216,LNG023,publish daily note,Tableau Owner,30,5.7,Ready
+ACT0217,LNG014,repair SQL model,Tableau Owner,3,16.6,In Review
+ACT0218,LNG025,publish daily note,Database Steward,13,4.8,Queued
+ACT0219,LNG013,automate pull,Database Steward,29,4.2,Ready
+ACT0220,LNG007,refresh Tableau extract,Database Steward,21,11.0,Ready
+ACT0221,LNG023,document metric definition,Market Editor,14,13.2,Complete
+ACT0222,LNG031,validate source,Market Editor,21,13.3,Ready
+ACT0223,LNG024,refresh Tableau extract,Market Editor,17,12.3,Ready
+ACT0224,LNG036,validate source,Market Editor,22,20.2,Ready
+ACT0225,LNG027,validate source,Database Steward,30,20.5,Ready
+ACT0226,LNG020,publish daily note,Data Analyst,34,10.6,In Review
+ACT0227,LNG008,refresh Tableau extract,Data Analyst,36,14.0,Queued
+ACT0228,LNG008,repair SQL model,Database Steward,34,4.7,Ready
+ACT0229,LNG004,automate pull,Database Steward,34,23.4,Ready
+ACT0230,LNG026,repair SQL model,Market Editor,11,16.8,In Review
+ACT0231,LNG012,document metric definition,Tableau Owner,22,8.0,Queued
+ACT0232,LNG014,publish daily note,Tableau Owner,7,17.1,In Review
+ACT0233,LNG036,publish daily note,Data Analyst,25,15.9,In Review
+ACT0234,LNG030,document metric definition,Data Analyst,7,6.5,Complete
+ACT0235,LNG032,refresh Tableau extract,Data Analyst,19,8.5,Ready
+ACT0236,LNG032,repair SQL model,Tableau Owner,35,8.2,Ready
+ACT0237,LNG020,automate pull,Database Steward,31,14.6,In Review
+ACT0238,LNG004,repair SQL model,Database Steward,22,9.2,Queued
+ACT0239,LNG030,validate source,Data Analyst,10,9.4,In Review
+ACT0240,LNG032,document metric definition,Market Editor,31,11.0,Ready
+ACT0241,LNG029,publish daily note,Tableau Owner,21,6.5,In Review
+ACT0242,LNG009,publish daily note,Market Editor,18,8.4,Queued
+ACT0243,LNG007,document metric definition,Data Analyst,36,17.2,Ready
+ACT0244,LNG032,repair SQL model,Data Analyst,21,1.5,Queued
+ACT0245,LNG022,repair SQL model,Database Steward,25,8.2,Queued
+ACT0246,LNG002,document metric definition,Data Analyst,32,16.4,In Review
+ACT0247,LNG029,document metric definition,Tableau Owner,6,15.3,Ready
+ACT0248,LNG014,validate source,Data Analyst,4,4.8,In Review
+ACT0249,LNG007,repair SQL model,Tableau Owner,9,13.5,In Review
+ACT0250,LNG007,document metric definition,Tableau Owner,14,14.3,In Review
+ACT0251,LNG009,repair SQL model,Market Editor,6,8.1,Ready
+ACT0252,LNG007,publish daily note,Tableau Owner,33,15.2,Queued
+ACT0253,LNG023,publish daily note,Tableau Owner,23,15.9,Complete
+ACT0254,LNG018,automate pull,Tableau Owner,31,24.1,Ready
+ACT0255,LNG009,automate pull,Data Analyst,4,18.2,Ready
+ACT0256,LNG019,refresh Tableau extract,Data Analyst,28,13.1,In Review
+ACT0257,LNG025,repair SQL model,Data Analyst,13,8.4,Queued
+ACT0258,LNG033,publish daily note,Data Analyst,29,1.5,Queued
+ACT0259,LNG029,automate pull,Market Editor,31,18.2,Complete
+ACT0260,LNG008,document metric definition,Database Steward,24,12.8,Queued

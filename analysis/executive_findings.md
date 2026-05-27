@@ -2,14 +2,15 @@
 
 ## What I analyzed
 
-I joined 5,040 daily metric rows, 760 source events, and 220 action candidates for LNG shipping market data automation, Tableau products, and client reporting.
+I modeled 5,040 LNG route-day records, 840 source events, and 260 action candidates across 36 shipping routes.
 
 ## Findings
 
-- The highest-priority shipping route is SHI016 with a priority score of 106.46.
-- The top queue combines 53.0 average risk with 78.2 quality score and $933,079 estimated impact.
-- The strongest use case is turning repeated stakeholder questions into a ranked operating digest.
+- **Highest priority route:** Nigeria Bonny to Fos Cavaou ranks first with a priority score of 126.2, 636 validation exceptions, and $1,057,047 in modeled market-data impact.
+- **Publication risk:** Portfolio report readiness is 76.3, which means recurring daily market notes need validation checks before client distribution.
+- **Tableau risk:** 34 subscription routes are at risk from extract latency or low readiness.
+- **Operating pattern:** The largest queue drivers are validation gaps, Tableau latency, open source events, and manual checks that can be converted into SQL/Python rules.
 
 ## Recommendation
 
-Prioritize the top queue before scaling more dashboards. The project should help leaders decide which shipping route risks need action, validation, or monitoring.
+Prioritize the top validation queue before adding new dashboards. The fastest improvement is to reconcile broker fixture, AIS, port lineup, and price-deck fields, then automate the recurring checks that block the daily LNG market report.

@@ -1,0 +1,789 @@
+{
+  "summary": {
+    "portfolio": {
+      "route_count": 36,
+      "daily_metric_rows": 5040,
+      "source_event_rows": 840,
+      "action_rows": 260,
+      "avg_report_readiness_score": 76.3,
+      "open_event_count": 366,
+      "validation_exceptions": 19662,
+      "tableau_at_risk_count": 34
+    },
+    "top_route": {
+      "entity_id": "LNG010",
+      "route_name": "Nigeria Bonny to Fos Cavaou",
+      "basin": "Atlantic",
+      "market_owner": "Editorial",
+      "avg_spot_rate_usd_day": 73017.0,
+      "avg_congestion_index": 7.2,
+      "source_completeness_pct": 85.8,
+      "validation_exceptions": 636,
+      "open_event_count": 18,
+      "event_impact_usd": 1057047.0,
+      "avg_tableau_latency_min": 97.2,
+      "report_readiness_score": 71.2,
+      "automation_score": 42.4,
+      "priority_score": 126.2,
+      "primary_gap": "Validation",
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published.",
+      "priority_rank": 1
+    },
+    "gap_mix": {
+      "Validation": 33,
+      "Tableau latency": 3
+    },
+    "basin_rollup": [
+      {
+        "basin": "Atlantic",
+        "route_count": 11,
+        "avg_priority_score": 100.4,
+        "avg_report_readiness_score": 75.4,
+        "open_events": 118,
+        "validation_exceptions": 6056
+      },
+      {
+        "basin": "Mediterranean",
+        "route_count": 2,
+        "avg_priority_score": 98.9,
+        "avg_report_readiness_score": 75.9,
+        "open_events": 25,
+        "validation_exceptions": 1087
+      },
+      {
+        "basin": "Middle East",
+        "route_count": 6,
+        "avg_priority_score": 91.5,
+        "avg_report_readiness_score": 77.8,
+        "open_events": 59,
+        "validation_exceptions": 3096
+      },
+      {
+        "basin": "Pacific",
+        "route_count": 15,
+        "avg_priority_score": 91.0,
+        "avg_report_readiness_score": 76.3,
+        "open_events": 144,
+        "validation_exceptions": 8241
+      },
+      {
+        "basin": "Indian Ocean",
+        "route_count": 1,
+        "avg_priority_score": 89.4,
+        "avg_report_readiness_score": 74.8,
+        "open_events": 12,
+        "validation_exceptions": 582
+      },
+      {
+        "basin": "Arctic",
+        "route_count": 1,
+        "avg_priority_score": 81.8,
+        "avg_report_readiness_score": 77.6,
+        "open_events": 8,
+        "validation_exceptions": 600
+      }
+    ]
+  },
+  "priorityQueue": [
+    {
+      "entity_id": "LNG010",
+      "route_name": "Nigeria Bonny to Fos Cavaou",
+      "basin": "Atlantic",
+      "market_owner": "Editorial",
+      "avg_spot_rate_usd_day": 73017.0,
+      "avg_congestion_index": 7.2,
+      "source_completeness_pct": 85.8,
+      "validation_exceptions": 636,
+      "open_event_count": 18,
+      "event_impact_usd": 1057047.0,
+      "avg_tableau_latency_min": 97.2,
+      "report_readiness_score": 71.2,
+      "automation_score": 42.4,
+      "priority_score": 126.2,
+      "primary_gap": "Validation",
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published.",
+      "priority_rank": 1
+    },
+    {
+      "entity_id": "LNG011",
+      "route_name": "Angola LNG to Tianjin",
+      "basin": "Atlantic",
+      "market_owner": "Market Analytics",
+      "avg_spot_rate_usd_day": 80186.0,
+      "avg_congestion_index": 8.1,
+      "source_completeness_pct": 85.9,
+      "validation_exceptions": 626,
+      "open_event_count": 14,
+      "event_impact_usd": 1066639.0,
+      "avg_tableau_latency_min": 102.5,
+      "report_readiness_score": 71.3,
+      "automation_score": 46.6,
+      "priority_score": 121.4,
+      "primary_gap": "Validation",
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published.",
+      "priority_rank": 2
+    },
+    {
+      "entity_id": "LNG035",
+      "route_name": "Bintulu to Map Ta Phut",
+      "basin": "Pacific",
+      "market_owner": "Editorial",
+      "avg_spot_rate_usd_day": 64467.0,
+      "avg_congestion_index": 8.0,
+      "source_completeness_pct": 85.0,
+      "validation_exceptions": 690,
+      "open_event_count": 14,
+      "event_impact_usd": 1038987.0,
+      "avg_tableau_latency_min": 104.5,
+      "report_readiness_score": 69.2,
+      "automation_score": 61.4,
+      "priority_score": 120.7,
+      "primary_gap": "Validation",
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published.",
+      "priority_rank": 3
+    },
+    {
+      "entity_id": "LNG034",
+      "route_name": "Qatar Ras Laffan to Milford Haven",
+      "basin": "Middle East",
+      "market_owner": "Market Analytics",
+      "avg_spot_rate_usd_day": 90358.0,
+      "avg_congestion_index": 7.3,
+      "source_completeness_pct": 89.7,
+      "validation_exceptions": 493,
+      "open_event_count": 15,
+      "event_impact_usd": 1186842.0,
+      "avg_tableau_latency_min": 92.4,
+      "report_readiness_score": 77.8,
+      "automation_score": 64.7,
+      "priority_score": 109.2,
+      "primary_gap": "Validation",
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published.",
+      "priority_rank": 4
+    },
+    {
+      "entity_id": "LNG023",
+      "route_name": "PNG LNG to Osaka",
+      "basin": "Pacific",
+      "market_owner": "Portfolio Data",
+      "avg_spot_rate_usd_day": 74580.0,
+      "avg_congestion_index": 7.9,
+      "source_completeness_pct": 87.9,
+      "validation_exceptions": 567,
+      "open_event_count": 12,
+      "event_impact_usd": 1086709.0,
+      "avg_tableau_latency_min": 99.8,
+      "report_readiness_score": 74.5,
+      "automation_score": 71.9,
+      "priority_score": 108.2,
+      "primary_gap": "Validation",
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published.",
+      "priority_rank": 5
+    },
+    {
+      "entity_id": "LNG005",
+      "route_name": "Plaquemines to Gate",
+      "basin": "Atlantic",
+      "market_owner": "Editorial",
+      "avg_spot_rate_usd_day": 83059.0,
+      "avg_congestion_index": 7.9,
+      "source_completeness_pct": 85.0,
+      "validation_exceptions": 668,
+      "open_event_count": 10,
+      "event_impact_usd": 710161.0,
+      "avg_tableau_latency_min": 103.6,
+      "report_readiness_score": 69.6,
+      "automation_score": 64.9,
+      "priority_score": 107.7,
+      "primary_gap": "Validation",
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published.",
+      "priority_rank": 6
+    },
+    {
+      "entity_id": "LNG017",
+      "route_name": "Bintulu to Guangdong Dapeng",
+      "basin": "Pacific",
+      "market_owner": "Portfolio Data",
+      "avg_spot_rate_usd_day": 79796.0,
+      "avg_congestion_index": 8.0,
+      "source_completeness_pct": 86.9,
+      "validation_exceptions": 608,
+      "open_event_count": 11,
+      "event_impact_usd": 873866.0,
+      "avg_tableau_latency_min": 100.9,
+      "report_readiness_score": 72.7,
+      "automation_score": 67.6,
+      "priority_score": 107.7,
+      "primary_gap": "Validation",
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published.",
+      "priority_rank": 7
+    },
+    {
+      "entity_id": "LNG028",
+      "route_name": "US Gulf reload to Bahia Blanca",
+      "basin": "Atlantic",
+      "market_owner": "Portfolio Data",
+      "avg_spot_rate_usd_day": 66684.0,
+      "avg_congestion_index": 7.3,
+      "source_completeness_pct": 89.0,
+      "validation_exceptions": 532,
+      "open_event_count": 11,
+      "event_impact_usd": 1263621.0,
+      "avg_tableau_latency_min": 93.2,
+      "report_readiness_score": 76.4,
+      "automation_score": 52.1,
+      "priority_score": 107.2,
+      "primary_gap": "Validation",
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published.",
+      "priority_rank": 8
+    },
+    {
+      "entity_id": "LNG027",
+      "route_name": "Algeria Arzew to Cartagena",
+      "basin": "Mediterranean",
+      "market_owner": "Market Analytics",
+      "avg_spot_rate_usd_day": 87739.0,
+      "avg_congestion_index": 6.6,
+      "source_completeness_pct": 88.6,
+      "validation_exceptions": 549,
+      "open_event_count": 12,
+      "event_impact_usd": 1266057.0,
+      "avg_tableau_latency_min": 89.3,
+      "report_readiness_score": 75.8,
+      "automation_score": 62.3,
+      "priority_score": 104.3,
+      "primary_gap": "Validation",
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published.",
+      "priority_rank": 9
+    },
+    {
+      "entity_id": "LNG021",
+      "route_name": "Wheatstone to Shanghai",
+      "basin": "Pacific",
+      "market_owner": "Market Analytics",
+      "avg_spot_rate_usd_day": 62072.0,
+      "avg_congestion_index": 6.6,
+      "source_completeness_pct": 87.6,
+      "validation_exceptions": 705,
+      "open_event_count": 9,
+      "event_impact_usd": 1143410.0,
+      "avg_tableau_latency_min": 94.6,
+      "report_readiness_score": 71.9,
+      "automation_score": 72.2,
+      "priority_score": 102.8,
+      "primary_gap": "Validation",
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published.",
+      "priority_rank": 10
+    },
+    {
+      "entity_id": "LNG015",
+      "route_name": "Trinidad Point Fortin to Everett",
+      "basin": "Atlantic",
+      "market_owner": "Market Analytics",
+      "avg_spot_rate_usd_day": 64593.0,
+      "avg_congestion_index": 6.6,
+      "source_completeness_pct": 86.7,
+      "validation_exceptions": 574,
+      "open_event_count": 10,
+      "event_impact_usd": 1086081.0,
+      "avg_tableau_latency_min": 90.2,
+      "report_readiness_score": 73.5,
+      "automation_score": 60.4,
+      "priority_score": 100.9,
+      "primary_gap": "Validation",
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published.",
+      "priority_rank": 11
+    },
+    {
+      "entity_id": "LNG029",
+      "route_name": "Qatar Ras Laffan to Kuwait Mina",
+      "basin": "Middle East",
+      "market_owner": "Editorial",
+      "avg_spot_rate_usd_day": 69086.0,
+      "avg_congestion_index": 7.9,
+      "source_completeness_pct": 89.0,
+      "validation_exceptions": 527,
+      "open_event_count": 7,
+      "event_impact_usd": 856319.0,
+      "avg_tableau_latency_min": 98.3,
+      "report_readiness_score": 76.3,
+      "automation_score": 63.1,
+      "priority_score": 96.1,
+      "primary_gap": "Validation",
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published.",
+      "priority_rank": 12
+    }
+  ],
+  "validationQueue": [
+    {
+      "priority_rank": 3,
+      "entity_id": "LNG035",
+      "route_name": "Bintulu to Map Ta Phut",
+      "primary_gap": "Validation",
+      "source_completeness_pct": 85.0,
+      "validation_exceptions": 690,
+      "open_event_count": 14,
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published."
+    },
+    {
+      "priority_rank": 6,
+      "entity_id": "LNG005",
+      "route_name": "Plaquemines to Gate",
+      "primary_gap": "Validation",
+      "source_completeness_pct": 85.0,
+      "validation_exceptions": 668,
+      "open_event_count": 10,
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published."
+    },
+    {
+      "priority_rank": 1,
+      "entity_id": "LNG010",
+      "route_name": "Nigeria Bonny to Fos Cavaou",
+      "primary_gap": "Validation",
+      "source_completeness_pct": 85.8,
+      "validation_exceptions": 636,
+      "open_event_count": 18,
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published."
+    },
+    {
+      "priority_rank": 2,
+      "entity_id": "LNG011",
+      "route_name": "Angola LNG to Tianjin",
+      "primary_gap": "Validation",
+      "source_completeness_pct": 85.9,
+      "validation_exceptions": 626,
+      "open_event_count": 14,
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published."
+    },
+    {
+      "priority_rank": 11,
+      "entity_id": "LNG015",
+      "route_name": "Trinidad Point Fortin to Everett",
+      "primary_gap": "Validation",
+      "source_completeness_pct": 86.7,
+      "validation_exceptions": 574,
+      "open_event_count": 10,
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published."
+    },
+    {
+      "priority_rank": 23,
+      "entity_id": "LNG016",
+      "route_name": "Bintulu to Incheon",
+      "primary_gap": "Validation",
+      "source_completeness_pct": 86.9,
+      "validation_exceptions": 622,
+      "open_event_count": 2,
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published."
+    },
+    {
+      "priority_rank": 7,
+      "entity_id": "LNG017",
+      "route_name": "Bintulu to Guangdong Dapeng",
+      "primary_gap": "Validation",
+      "source_completeness_pct": 86.9,
+      "validation_exceptions": 608,
+      "open_event_count": 11,
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published."
+    },
+    {
+      "priority_rank": 19,
+      "entity_id": "LNG020",
+      "route_name": "Gorgon to Pyeongtaek",
+      "primary_gap": "Validation",
+      "source_completeness_pct": 87.3,
+      "validation_exceptions": 607,
+      "open_event_count": 10,
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published."
+    },
+    {
+      "priority_rank": 10,
+      "entity_id": "LNG021",
+      "route_name": "Wheatstone to Shanghai",
+      "primary_gap": "Validation",
+      "source_completeness_pct": 87.6,
+      "validation_exceptions": 705,
+      "open_event_count": 9,
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published."
+    },
+    {
+      "priority_rank": 29,
+      "entity_id": "LNG022",
+      "route_name": "Prelude FLNG to Taiwan CPC",
+      "primary_gap": "Validation",
+      "source_completeness_pct": 87.6,
+      "validation_exceptions": 565,
+      "open_event_count": 5,
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published."
+    },
+    {
+      "priority_rank": 5,
+      "entity_id": "LNG023",
+      "route_name": "PNG LNG to Osaka",
+      "primary_gap": "Validation",
+      "source_completeness_pct": 87.9,
+      "validation_exceptions": 567,
+      "open_event_count": 12,
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published."
+    },
+    {
+      "priority_rank": 24,
+      "entity_id": "LNG025",
+      "route_name": "Mozambique Area 1 to Jebel Ali",
+      "primary_gap": "Validation",
+      "source_completeness_pct": 88.0,
+      "validation_exceptions": 582,
+      "open_event_count": 12,
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published."
+    },
+    {
+      "priority_rank": 15,
+      "entity_id": "LNG026",
+      "route_name": "Egypt Idku to Rovigo",
+      "primary_gap": "Validation",
+      "source_completeness_pct": 88.4,
+      "validation_exceptions": 538,
+      "open_event_count": 13,
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published."
+    },
+    {
+      "priority_rank": 9,
+      "entity_id": "LNG027",
+      "route_name": "Algeria Arzew to Cartagena",
+      "primary_gap": "Validation",
+      "source_completeness_pct": 88.6,
+      "validation_exceptions": 549,
+      "open_event_count": 12,
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published."
+    },
+    {
+      "priority_rank": 21,
+      "entity_id": "LNG030",
+      "route_name": "Gladstone to Jiangsu Rudong",
+      "primary_gap": "Validation",
+      "source_completeness_pct": 88.9,
+      "validation_exceptions": 554,
+      "open_event_count": 14,
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published."
+    },
+    {
+      "priority_rank": 16,
+      "entity_id": "LNG031",
+      "route_name": "Sabine Pass to Tianjin",
+      "primary_gap": "Validation",
+      "source_completeness_pct": 89.0,
+      "validation_exceptions": 672,
+      "open_event_count": 10,
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published."
+    },
+    {
+      "priority_rank": 8,
+      "entity_id": "LNG028",
+      "route_name": "US Gulf reload to Bahia Blanca",
+      "primary_gap": "Validation",
+      "source_completeness_pct": 89.0,
+      "validation_exceptions": 532,
+      "open_event_count": 11,
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published."
+    },
+    {
+      "priority_rank": 12,
+      "entity_id": "LNG029",
+      "route_name": "Qatar Ras Laffan to Kuwait Mina",
+      "primary_gap": "Validation",
+      "source_completeness_pct": 89.0,
+      "validation_exceptions": 527,
+      "open_event_count": 7,
+      "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published."
+    }
+  ],
+  "tableauHealth": [
+    {
+      "entity_id": "LNG035",
+      "route_name": "Bintulu to Map Ta Phut",
+      "avg_tableau_latency_min": 104.5,
+      "report_readiness_score": 69.2,
+      "automation_score": 61.4,
+      "subscription_status": "At risk"
+    },
+    {
+      "entity_id": "LNG005",
+      "route_name": "Plaquemines to Gate",
+      "avg_tableau_latency_min": 103.6,
+      "report_readiness_score": 69.6,
+      "automation_score": 64.9,
+      "subscription_status": "At risk"
+    },
+    {
+      "entity_id": "LNG011",
+      "route_name": "Angola LNG to Tianjin",
+      "avg_tableau_latency_min": 102.5,
+      "report_readiness_score": 71.3,
+      "automation_score": 46.6,
+      "subscription_status": "At risk"
+    },
+    {
+      "entity_id": "LNG017",
+      "route_name": "Bintulu to Guangdong Dapeng",
+      "avg_tableau_latency_min": 100.9,
+      "report_readiness_score": 72.7,
+      "automation_score": 67.6,
+      "subscription_status": "At risk"
+    },
+    {
+      "entity_id": "LNG023",
+      "route_name": "PNG LNG to Osaka",
+      "avg_tableau_latency_min": 99.8,
+      "report_readiness_score": 74.5,
+      "automation_score": 71.9,
+      "subscription_status": "At risk"
+    },
+    {
+      "entity_id": "LNG029",
+      "route_name": "Qatar Ras Laffan to Kuwait Mina",
+      "avg_tableau_latency_min": 98.3,
+      "report_readiness_score": 76.3,
+      "automation_score": 63.1,
+      "subscription_status": "At risk"
+    },
+    {
+      "entity_id": "LNG010",
+      "route_name": "Nigeria Bonny to Fos Cavaou",
+      "avg_tableau_latency_min": 97.2,
+      "report_readiness_score": 71.2,
+      "automation_score": 42.4,
+      "subscription_status": "At risk"
+    },
+    {
+      "entity_id": "LNG016",
+      "route_name": "Bintulu to Incheon",
+      "avg_tableau_latency_min": 96.5,
+      "report_readiness_score": 72.6,
+      "automation_score": 44.6,
+      "subscription_status": "At risk"
+    },
+    {
+      "entity_id": "LNG021",
+      "route_name": "Wheatstone to Shanghai",
+      "avg_tableau_latency_min": 94.6,
+      "report_readiness_score": 71.9,
+      "automation_score": 72.2,
+      "subscription_status": "At risk"
+    },
+    {
+      "entity_id": "LNG022",
+      "route_name": "Prelude FLNG to Taiwan CPC",
+      "avg_tableau_latency_min": 94.5,
+      "report_readiness_score": 74.4,
+      "automation_score": 81.9,
+      "subscription_status": "At risk"
+    },
+    {
+      "entity_id": "LNG028",
+      "route_name": "US Gulf reload to Bahia Blanca",
+      "avg_tableau_latency_min": 93.2,
+      "report_readiness_score": 76.4,
+      "automation_score": 52.1,
+      "subscription_status": "At risk"
+    },
+    {
+      "entity_id": "LNG034",
+      "route_name": "Qatar Ras Laffan to Milford Haven",
+      "avg_tableau_latency_min": 92.4,
+      "report_readiness_score": 77.8,
+      "automation_score": 64.7,
+      "subscription_status": "At risk"
+    }
+  ],
+  "dailyReport": [
+    {
+      "report_date": "2026-05-20",
+      "entity_id": "LNG011",
+      "route_name": "Angola LNG to Tianjin",
+      "spot_rate_usd_day": 89857.0,
+      "netback_spread_usd_mmbtu": 1.83,
+      "cargo_count": 5,
+      "market_move_pct": 14.0,
+      "report_readiness_score": 75.9
+    },
+    {
+      "report_date": "2026-05-20",
+      "entity_id": "LNG010",
+      "route_name": "Nigeria Bonny to Fos Cavaou",
+      "spot_rate_usd_day": 79142.0,
+      "netback_spread_usd_mmbtu": 1.67,
+      "cargo_count": 4,
+      "market_move_pct": 11.5,
+      "report_readiness_score": 67.9
+    },
+    {
+      "report_date": "2026-05-20",
+      "entity_id": "LNG018",
+      "route_name": "Tangguh to Sodegaura",
+      "spot_rate_usd_day": 84650.0,
+      "netback_spread_usd_mmbtu": 1.72,
+      "cargo_count": 4,
+      "market_move_pct": 11.4,
+      "report_readiness_score": 84.3
+    },
+    {
+      "report_date": "2026-05-20",
+      "entity_id": "LNG015",
+      "route_name": "Trinidad Point Fortin to Everett",
+      "spot_rate_usd_day": 62254.0,
+      "netback_spread_usd_mmbtu": 1.67,
+      "cargo_count": 9,
+      "market_move_pct": 10.8,
+      "report_readiness_score": 72.3
+    },
+    {
+      "report_date": "2026-05-20",
+      "entity_id": "LNG023",
+      "route_name": "PNG LNG to Osaka",
+      "spot_rate_usd_day": 78621.0,
+      "netback_spread_usd_mmbtu": 2.11,
+      "cargo_count": 7,
+      "market_move_pct": 10.2,
+      "report_readiness_score": 79.2
+    },
+    {
+      "report_date": "2026-05-20",
+      "entity_id": "LNG002",
+      "route_name": "Corpus Christi to Isle of Grain",
+      "spot_rate_usd_day": 75946.0,
+      "netback_spread_usd_mmbtu": 1.23,
+      "cargo_count": 6,
+      "market_move_pct": 9.8,
+      "report_readiness_score": 79.0
+    },
+    {
+      "report_date": "2026-05-20",
+      "entity_id": "LNG031",
+      "route_name": "Sabine Pass to Tianjin",
+      "spot_rate_usd_day": 81197.0,
+      "netback_spread_usd_mmbtu": 1.62,
+      "cargo_count": 8,
+      "market_move_pct": 9.5,
+      "report_readiness_score": 76.8
+    },
+    {
+      "report_date": "2026-05-20",
+      "entity_id": "LNG001",
+      "route_name": "Sabine Pass to Zeebrugge",
+      "spot_rate_usd_day": 72530.0,
+      "netback_spread_usd_mmbtu": 1.72,
+      "cargo_count": 3,
+      "market_move_pct": 9.3,
+      "report_readiness_score": 78.0
+    },
+    {
+      "report_date": "2026-05-20",
+      "entity_id": "LNG029",
+      "route_name": "Qatar Ras Laffan to Kuwait Mina",
+      "spot_rate_usd_day": 79374.0,
+      "netback_spread_usd_mmbtu": 2.32,
+      "cargo_count": 4,
+      "market_move_pct": 9.1,
+      "report_readiness_score": 80.1
+    },
+    {
+      "report_date": "2026-05-20",
+      "entity_id": "LNG003",
+      "route_name": "Freeport to Montoir",
+      "spot_rate_usd_day": 87770.0,
+      "netback_spread_usd_mmbtu": 1.17,
+      "cargo_count": 7,
+      "market_move_pct": 9.0,
+      "report_readiness_score": 76.5
+    },
+    {
+      "report_date": "2026-05-20",
+      "entity_id": "LNG035",
+      "route_name": "Bintulu to Map Ta Phut",
+      "spot_rate_usd_day": 59321.0,
+      "netback_spread_usd_mmbtu": 2.49,
+      "cargo_count": 7,
+      "market_move_pct": 8.7,
+      "report_readiness_score": 71.6
+    },
+    {
+      "report_date": "2026-05-20",
+      "entity_id": "LNG004",
+      "route_name": "Cameron to Bilbao",
+      "spot_rate_usd_day": 76087.0,
+      "netback_spread_usd_mmbtu": 1.3,
+      "cargo_count": 5,
+      "market_move_pct": 8.3,
+      "report_readiness_score": 69.0
+    },
+    {
+      "report_date": "2026-05-20",
+      "entity_id": "LNG026",
+      "route_name": "Egypt Idku to Rovigo",
+      "spot_rate_usd_day": 91744.0,
+      "netback_spread_usd_mmbtu": 2.0,
+      "cargo_count": 3,
+      "market_move_pct": 8.2,
+      "report_readiness_score": 75.2
+    },
+    {
+      "report_date": "2026-05-20",
+      "entity_id": "LNG006",
+      "route_name": "Qatar Ras Laffan to Dahej",
+      "spot_rate_usd_day": 102743.0,
+      "netback_spread_usd_mmbtu": 1.5,
+      "cargo_count": 4,
+      "market_move_pct": 8.1,
+      "report_readiness_score": 76.8
+    }
+  ],
+  "basinRollup": [
+    {
+      "basin": "Atlantic",
+      "route_count": 11,
+      "avg_priority_score": 100.4,
+      "avg_report_readiness_score": 75.4,
+      "open_events": 118,
+      "validation_exceptions": 6056
+    },
+    {
+      "basin": "Mediterranean",
+      "route_count": 2,
+      "avg_priority_score": 98.9,
+      "avg_report_readiness_score": 75.9,
+      "open_events": 25,
+      "validation_exceptions": 1087
+    },
+    {
+      "basin": "Middle East",
+      "route_count": 6,
+      "avg_priority_score": 91.5,
+      "avg_report_readiness_score": 77.8,
+      "open_events": 59,
+      "validation_exceptions": 3096
+    },
+    {
+      "basin": "Pacific",
+      "route_count": 15,
+      "avg_priority_score": 91.0,
+      "avg_report_readiness_score": 76.3,
+      "open_events": 144,
+      "validation_exceptions": 8241
+    },
+    {
+      "basin": "Indian Ocean",
+      "route_count": 1,
+      "avg_priority_score": 89.4,
+      "avg_report_readiness_score": 74.8,
+      "open_events": 12,
+      "validation_exceptions": 582
+    },
+    {
+      "basin": "Arctic",
+      "route_count": 1,
+      "avg_priority_score": 81.8,
+      "avg_report_readiness_score": 77.6,
+      "open_events": 8,
+      "validation_exceptions": 600
+    }
+  ]
+}

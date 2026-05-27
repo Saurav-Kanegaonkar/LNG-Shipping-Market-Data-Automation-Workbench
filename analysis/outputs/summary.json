@@ -1,0 +1,85 @@
+{
+  "portfolio": {
+    "route_count": 36,
+    "daily_metric_rows": 5040,
+    "source_event_rows": 840,
+    "action_rows": 260,
+    "avg_report_readiness_score": 76.3,
+    "open_event_count": 366,
+    "validation_exceptions": 19662,
+    "tableau_at_risk_count": 34
+  },
+  "top_route": {
+    "entity_id": "LNG010",
+    "route_name": "Nigeria Bonny to Fos Cavaou",
+    "basin": "Atlantic",
+    "market_owner": "Editorial",
+    "avg_spot_rate_usd_day": 73017.0,
+    "avg_congestion_index": 7.2,
+    "source_completeness_pct": 85.8,
+    "validation_exceptions": 636,
+    "open_event_count": 18,
+    "event_impact_usd": 1057047.0,
+    "avg_tableau_latency_min": 97.2,
+    "report_readiness_score": 71.2,
+    "automation_score": 42.4,
+    "priority_score": 126.2,
+    "primary_gap": "Validation",
+    "recommended_next_move": "Reconcile broker, AIS, and port lineup fields before the daily note is published.",
+    "priority_rank": 1
+  },
+  "gap_mix": {
+    "Validation": 33,
+    "Tableau latency": 3
+  },
+  "basin_rollup": [
+    {
+      "basin": "Atlantic",
+      "route_count": 11,
+      "avg_priority_score": 100.4,
+      "avg_report_readiness_score": 75.4,
+      "open_events": 118,
+      "validation_exceptions": 6056
+    },
+    {
+      "basin": "Mediterranean",
+      "route_count": 2,
+      "avg_priority_score": 98.9,
+      "avg_report_readiness_score": 75.9,
+      "open_events": 25,
+      "validation_exceptions": 1087
+    },
+    {
+      "basin": "Middle East",
+      "route_count": 6,
+      "avg_priority_score": 91.5,
+      "avg_report_readiness_score": 77.8,
+      "open_events": 59,
+      "validation_exceptions": 3096
+    },
+    {
+      "basin": "Pacific",
+      "route_count": 15,
+      "avg_priority_score": 91.0,
+      "avg_report_readiness_score": 76.3,
+      "open_events": 144,
+      "validation_exceptions": 8241
+    },
+    {
+      "basin": "Indian Ocean",
+      "route_count": 1,
+      "avg_priority_score": 89.4,
+      "avg_report_readiness_score": 74.8,
+      "open_events": 12,
+      "validation_exceptions": 582
+    },
+    {
+      "basin": "Arctic",
+      "route_count": 1,
+      "avg_priority_score": 81.8,
+      "avg_report_readiness_score": 77.6,
+      "open_events": 8,
+      "validation_exceptions": 600
+    }
+  ]
+}

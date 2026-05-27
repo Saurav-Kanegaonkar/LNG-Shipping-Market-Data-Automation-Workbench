@@ -1,26 +1,37 @@
-entity_id,entity_name,segment,priority_score,avg_risk_score,avg_quality_score,estimated_impact
-SHI016,Shipping route 16,Strategic,106.46,53.0,78.2,933079
-SHI019,Shipping route 19,Strategic,97.27,51.2,79.6,826295
-SHI022,Shipping route 22,Strategic,93.36,47.5,82.0,814184
-SHI027,Shipping route 27,Watch,90.27,51.7,78.2,717385
-SHI034,Shipping route 34,Core,89.13,50.5,81.1,724929
-SHI004,Shipping route 4,Watch,87.55,50.1,79.9,700364
-SHI033,Shipping route 33,Growth,84.69,47.7,81.3,688408
-SHI015,Shipping route 15,Strategic,83.38,52.4,83.0,636216
-SHI010,Shipping route 10,Growth,82.99,50.5,80.2,634625
-SHI028,Shipping route 28,Strategic,82.11,49.0,80.7,638151
-SHI025,Shipping route 25,Core,81.50,50.7,80.1,612303
-SHI012,Shipping route 12,Growth,81.09,50.6,79.5,604473
-SHI031,Shipping route 31,Watch,80.03,52.6,81.5,581168
-SHI008,Shipping route 8,Watch,79.90,50.9,80.6,589735
-SHI009,Shipping route 9,Growth,79.67,51.2,81.5,587807
-SHI003,Shipping route 3,Watch,78.51,50.8,82.5,580251
-SHI014,Shipping route 14,Growth,78.43,45.5,81.7,621297
-SHI035,Shipping route 35,Growth,78.30,48.4,80.3,587807
-SHI001,Shipping route 1,Growth,78.25,52.0,81.5,561359
-SHI011,Shipping route 11,Strategic,77.28,48.9,80.6,570291
-SHI002,Shipping route 2,Strategic,76.57,51.4,81.0,540462
-SHI026,Shipping route 26,Core,76.21,50.1,80.1,542608
-SHI018,Shipping route 18,Watch,75.68,51.8,80.8,524044
-SHI023,Shipping route 23,Watch,72.99,50.0,80.1,498686
-SHI024,Shipping route 24,Core,72.81,50.1,80.9,499169
+entity_id,route_name,basin,market_owner,avg_spot_rate_usd_day,avg_congestion_index,source_completeness_pct,validation_exceptions,open_event_count,event_impact_usd,avg_tableau_latency_min,report_readiness_score,automation_score,priority_score,primary_gap,recommended_next_move,priority_rank
+LNG010,Nigeria Bonny to Fos Cavaou,Atlantic,Editorial,73017.0,7.2,85.8,636,18,1057047.0,97.2,71.2,42.4,126.2,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",1
+LNG011,Angola LNG to Tianjin,Atlantic,Market Analytics,80186.0,8.1,85.9,626,14,1066639.0,102.5,71.3,46.6,121.4,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",2
+LNG035,Bintulu to Map Ta Phut,Pacific,Editorial,64467.0,8.0,85.0,690,14,1038987.0,104.5,69.2,61.4,120.7,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",3
+LNG034,Qatar Ras Laffan to Milford Haven,Middle East,Market Analytics,90358.0,7.3,89.7,493,15,1186842.0,92.4,77.8,64.7,109.2,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",4
+LNG023,PNG LNG to Osaka,Pacific,Portfolio Data,74580.0,7.9,87.9,567,12,1086709.0,99.8,74.5,71.9,108.2,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",5
+LNG005,Plaquemines to Gate,Atlantic,Editorial,83059.0,7.9,85.0,668,10,710161.0,103.6,69.6,64.9,107.7,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",6
+LNG017,Bintulu to Guangdong Dapeng,Pacific,Portfolio Data,79796.0,8.0,86.9,608,11,873866.0,100.9,72.7,67.6,107.7,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",7
+LNG028,US Gulf reload to Bahia Blanca,Atlantic,Portfolio Data,66684.0,7.3,89.0,532,11,1263621.0,93.2,76.4,52.1,107.2,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",8
+LNG027,Algeria Arzew to Cartagena,Mediterranean,Market Analytics,87739.0,6.6,88.6,549,12,1266057.0,89.3,75.8,62.3,104.3,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",9
+LNG021,Wheatstone to Shanghai,Pacific,Market Analytics,62072.0,6.6,87.6,705,9,1143410.0,94.6,71.9,72.2,102.8,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",10
+LNG015,Trinidad Point Fortin to Everett,Atlantic,Market Analytics,64593.0,6.6,86.7,574,10,1086081.0,90.2,73.5,60.4,100.9,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",11
+LNG029,Qatar Ras Laffan to Kuwait Mina,Middle East,Editorial,69086.0,7.9,89.0,527,7,856319.0,98.3,76.3,63.1,96.1,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",12
+LNG009,Oman Qalhat to Hazira,Middle East,Portfolio Data,77753.0,6.7,90.4,488,11,994512.0,87.6,78.8,76.5,93.9,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",13
+LNG001,Sabine Pass to Zeebrugge,Atlantic,Portfolio Data,65833.0,5.2,89.4,529,9,823453.0,78.8,77.3,29.2,93.8,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",14
+LNG026,Egypt Idku to Rovigo,Mediterranean,Editorial,89352.0,6.0,88.4,538,13,697858.0,84.0,76.0,80.5,93.6,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",15
+LNG031,Sabine Pass to Tianjin,Pacific,Market Analytics,75857.0,5.3,89.0,672,10,836011.0,84.0,74.2,73.3,93.3,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",16
+LNG002,Corpus Christi to Isle of Grain,Atlantic,Portfolio Data,72977.0,6.1,89.0,517,12,963004.0,84.6,76.9,83.2,93.1,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",17
+LNG003,Freeport to Montoir,Atlantic,Market Analytics,76114.0,6.7,89.5,513,9,641730.0,88.2,77.4,56.7,92.5,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",18
+LNG020,Gorgon to Pyeongtaek,Pacific,Portfolio Data,91147.0,6.0,87.3,607,10,800833.0,86.1,73.6,81.9,92.0,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",19
+LNG032,Corpus Christi to Pyeongtaek,Pacific,Editorial,77424.0,5.9,89.4,497,12,1148721.0,82.9,77.7,86.2,92.0,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",20
+LNG030,Gladstone to Jiangsu Rudong,Pacific,Portfolio Data,74076.0,4.7,88.9,554,14,762512.0,76.7,76.5,80.6,90.4,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",21
+LNG019,Ichthys to Futtsu,Pacific,Editorial,84236.0,5.3,92.2,418,14,1043751.0,75.5,82.3,74.5,90.0,Tableau latency,Move extract refresh logic into a scheduled SQL/Python job with owner alerts.,22
+LNG016,Bintulu to Incheon,Pacific,Editorial,71310.0,7.2,86.9,622,2,583981.0,96.5,72.6,44.6,89.9,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",23
+LNG025,Mozambique Area 1 to Jebel Ali,Indian Ocean,Portfolio Data,78102.0,5.4,88.0,582,12,822616.0,82.6,74.8,93.0,89.4,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",24
+LNG004,Cameron to Bilbao,Atlantic,Market Analytics,78549.0,7.2,89.8,498,9,639365.0,92.2,77.9,81.4,89.0,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",25
+LNG033,Cove Point to Dunkerque,Atlantic,Portfolio Data,85894.0,6.6,89.4,510,6,789457.0,89.4,77.3,53.3,88.7,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",26
+LNG007,Qatar Ras Laffan to South Hook,Middle East,Market Analytics,61110.0,5.3,90.2,628,11,804273.0,84.5,76.1,95.9,87.8,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",27
+LNG008,Qatar Ras Laffan to Futtsu,Middle East,Editorial,67849.0,5.9,90.3,473,7,981747.0,82.0,79.2,56.7,86.1,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",28
+LNG022,Prelude FLNG to Taiwan CPC,Pacific,Editorial,65937.0,7.2,87.6,565,5,575026.0,94.5,74.4,81.9,84.3,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",29
+LNG013,Snohvit to Klaipeda,Atlantic,Editorial,92706.0,5.4,91.1,453,10,902711.0,77.9,80.4,73.3,83.7,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",30
+LNG012,Yamal LNG to Zeebrugge,Arctic,Portfolio Data,87802.0,4.6,90.9,600,8,764661.0,79.0,77.6,73.7,81.8,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",31
+LNG014,Peru LNG to Manzanillo,Pacific,Portfolio Data,64892.0,5.9,91.5,438,8,762238.0,80.9,81.0,77.8,79.3,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",32
+LNG018,Tangguh to Sodegaura,Pacific,Market Analytics,81603.0,4.7,92.0,430,11,784248.0,71.8,81.9,74.9,79.2,Tableau latency,Move extract refresh logic into a scheduled SQL/Python job with owner alerts.,33
+LNG006,Qatar Ras Laffan to Dahej,Middle East,Portfolio Data,92071.0,4.6,89.9,487,8,920446.0,74.0,78.7,83.1,76.0,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",34
+LNG024,Sakhalin to Himeji,Pacific,Market Analytics,77201.0,4.8,92.8,375,9,684844.0,70.9,83.8,91.8,68.5,Tableau latency,Move extract refresh logic into a scheduled SQL/Python job with owner alerts.,35
+LNG036,Gorgon to Singapore SLNG,Pacific,Portfolio Data,66556.0,4.7,89.8,493,3,819839.0,74.6,78.6,80.4,67.1,Validation,"Reconcile broker, AIS, and port lineup fields before the daily note is published.",36

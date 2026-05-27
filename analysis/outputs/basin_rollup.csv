@@ -1,0 +1,7 @@
+basin,route_count,avg_priority_score,avg_report_readiness_score,open_events,validation_exceptions
+Atlantic,11,100.4,75.4,118,6056
+Mediterranean,2,98.9,75.9,25,1087
+Middle East,6,91.5,77.8,59,3096
+Pacific,15,91.0,76.3,144,8241
+Indian Ocean,1,89.4,74.8,12,582
+Arctic,1,81.8,77.6,8,600

@@ -1,0 +1,37 @@
+entity_id,route_name,avg_tableau_latency_min,report_readiness_score,automation_score,subscription_status
+LNG035,Bintulu to Map Ta Phut,104.5,69.2,61.4,At risk
+LNG005,Plaquemines to Gate,103.6,69.6,64.9,At risk
+LNG011,Angola LNG to Tianjin,102.5,71.3,46.6,At risk
+LNG017,Bintulu to Guangdong Dapeng,100.9,72.7,67.6,At risk
+LNG023,PNG LNG to Osaka,99.8,74.5,71.9,At risk
+LNG029,Qatar Ras Laffan to Kuwait Mina,98.3,76.3,63.1,At risk
+LNG010,Nigeria Bonny to Fos Cavaou,97.2,71.2,42.4,At risk
+LNG016,Bintulu to Incheon,96.5,72.6,44.6,At risk
+LNG021,Wheatstone to Shanghai,94.6,71.9,72.2,At risk
+LNG022,Prelude FLNG to Taiwan CPC,94.5,74.4,81.9,At risk
+LNG028,US Gulf reload to Bahia Blanca,93.2,76.4,52.1,At risk
+LNG034,Qatar Ras Laffan to Milford Haven,92.4,77.8,64.7,At risk
+LNG004,Cameron to Bilbao,92.2,77.9,81.4,At risk
+LNG015,Trinidad Point Fortin to Everett,90.2,73.5,60.4,At risk
+LNG033,Cove Point to Dunkerque,89.4,77.3,53.3,At risk
+LNG027,Algeria Arzew to Cartagena,89.3,75.8,62.3,At risk
+LNG003,Freeport to Montoir,88.2,77.4,56.7,At risk
+LNG009,Oman Qalhat to Hazira,87.6,78.8,76.5,At risk
+LNG020,Gorgon to Pyeongtaek,86.1,73.6,81.9,At risk
+LNG002,Corpus Christi to Isle of Grain,84.6,76.9,83.2,At risk
+LNG007,Qatar Ras Laffan to South Hook,84.5,76.1,95.9,At risk
+LNG026,Egypt Idku to Rovigo,84.0,76.0,80.5,At risk
+LNG031,Sabine Pass to Tianjin,84.0,74.2,73.3,At risk
+LNG032,Corpus Christi to Pyeongtaek,82.9,77.7,86.2,At risk
+LNG025,Mozambique Area 1 to Jebel Ali,82.6,74.8,93.0,At risk
+LNG008,Qatar Ras Laffan to Futtsu,82.0,79.2,56.7,At risk
+LNG014,Peru LNG to Manzanillo,80.9,81.0,77.8,At risk
+LNG012,Yamal LNG to Zeebrugge,79.0,77.6,73.7,At risk
+LNG001,Sabine Pass to Zeebrugge,78.8,77.3,29.2,At risk
+LNG013,Snohvit to Klaipeda,77.9,80.4,73.3,At risk
+LNG030,Gladstone to Jiangsu Rudong,76.7,76.5,80.6,At risk
+LNG036,Gorgon to Singapore SLNG,74.6,78.6,80.4,At risk
+LNG006,Qatar Ras Laffan to Dahej,74.0,78.7,83.1,At risk
+LNG018,Tangguh to Sodegaura,71.8,81.9,74.9,At risk
+LNG019,Ichthys to Futtsu,75.5,82.3,74.5,Watch
+LNG024,Sakhalin to Himeji,70.9,83.8,91.8,Watch

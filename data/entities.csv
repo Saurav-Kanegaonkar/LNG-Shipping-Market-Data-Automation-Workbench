@@ -1,37 +1,37 @@
-entity_id,entity_name,segment,owner
-SHI001,Shipping route 1,Growth,Customer
-SHI002,Shipping route 2,Strategic,Product
-SHI003,Shipping route 3,Watch,Product
-SHI004,Shipping route 4,Watch,Revenue
-SHI005,Shipping route 5,Strategic,Operations
-SHI006,Shipping route 6,Strategic,Customer
-SHI007,Shipping route 7,Watch,Analytics
-SHI008,Shipping route 8,Watch,Customer
-SHI009,Shipping route 9,Growth,Customer
-SHI010,Shipping route 10,Growth,Revenue
-SHI011,Shipping route 11,Strategic,Operations
-SHI012,Shipping route 12,Growth,Analytics
-SHI013,Shipping route 13,Growth,Analytics
-SHI014,Shipping route 14,Growth,Operations
-SHI015,Shipping route 15,Strategic,Revenue
-SHI016,Shipping route 16,Strategic,Product
-SHI017,Shipping route 17,Watch,Operations
-SHI018,Shipping route 18,Watch,Revenue
-SHI019,Shipping route 19,Strategic,Operations
-SHI020,Shipping route 20,Growth,Product
-SHI021,Shipping route 21,Growth,Analytics
-SHI022,Shipping route 22,Strategic,Product
-SHI023,Shipping route 23,Watch,Revenue
-SHI024,Shipping route 24,Core,Operations
-SHI025,Shipping route 25,Core,Product
-SHI026,Shipping route 26,Core,Product
-SHI027,Shipping route 27,Watch,Operations
-SHI028,Shipping route 28,Strategic,Product
-SHI029,Shipping route 29,Growth,Analytics
-SHI030,Shipping route 30,Core,Analytics
-SHI031,Shipping route 31,Watch,Analytics
-SHI032,Shipping route 32,Core,Operations
-SHI033,Shipping route 33,Growth,Revenue
-SHI034,Shipping route 34,Core,Revenue
-SHI035,Shipping route 35,Growth,Revenue
-SHI036,Shipping route 36,Core,Analytics
+entity_id,route_name,basin,load_region,discharge_region,market_owner,strategic_tier,base_spot_rate_usd_day,distance_nm,primary_source_system
+LNG001,Sabine Pass to Zeebrugge,Atlantic,US Gulf,Europe,Portfolio Data,Core,63524,4432,broker fixture sheet
+LNG002,Corpus Christi to Isle of Grain,Atlantic,US Gulf,Europe,Portfolio Data,Core,70406,5365,AIS position feed
+LNG003,Freeport to Montoir,Atlantic,US Gulf,Europe,Market Analytics,Coverage,73757,6131,port lineup
+LNG004,Cameron to Bilbao,Atlantic,US Gulf,Europe,Market Analytics,Watch,75979,7226,JODI demand pull
+LNG005,Plaquemines to Gate,Atlantic,US Gulf,Europe,Editorial,Coverage,79924,8002,JKM/TTF price deck
+LNG006,Qatar Ras Laffan to Dahej,Middle East,Qatar,India,Portfolio Data,Core,89612,8536,Baltic LNG index
+LNG007,Qatar Ras Laffan to South Hook,Middle East,Qatar,Europe,Market Analytics,Core,57988,9387,broker fixture sheet
+LNG008,Qatar Ras Laffan to Futtsu,Middle East,Qatar,Japan,Editorial,Watch,65282,10279,AIS position feed
+LNG009,Oman Qalhat to Hazira,Middle East,Oman,India,Portfolio Data,Coverage,74179,3908,port lineup
+LNG010,Nigeria Bonny to Fos Cavaou,Atlantic,West Africa,Europe,Editorial,Coverage,70534,4707,JODI demand pull
+LNG011,Angola LNG to Tianjin,Atlantic,West Africa,China,Market Analytics,Coverage,77557,5606,JKM/TTF price deck
+LNG012,Yamal LNG to Zeebrugge,Arctic,Russia,Europe,Portfolio Data,Watch,85373,6172,Baltic LNG index
+LNG013,Snohvit to Klaipeda,Atlantic,Norway,Baltic,Editorial,Coverage,90059,7181,broker fixture sheet
+LNG014,Peru LNG to Manzanillo,Pacific,Peru,Mexico,Portfolio Data,Coverage,62057,8114,AIS position feed
+LNG015,Trinidad Point Fortin to Everett,Atlantic,Caribbean,US Northeast,Market Analytics,Coverage,61806,8908,port lineup
+LNG016,Bintulu to Incheon,Pacific,Malaysia,Korea,Editorial,Watch,68515,9697,JODI demand pull
+LNG017,Bintulu to Guangdong Dapeng,Pacific,Malaysia,China,Portfolio Data,Coverage,77024,10334,JKM/TTF price deck
+LNG018,Tangguh to Sodegaura,Pacific,Indonesia,Japan,Market Analytics,Coverage,78852,3679,Baltic LNG index
+LNG019,Ichthys to Futtsu,Pacific,Australia,Japan,Editorial,Core,82027,4810,broker fixture sheet
+LNG020,Gorgon to Pyeongtaek,Pacific,Australia,Korea,Portfolio Data,Core,88214,5292,AIS position feed
+LNG021,Wheatstone to Shanghai,Pacific,Australia,China,Market Analytics,Coverage,59019,6254,port lineup
+LNG022,Prelude FLNG to Taiwan CPC,Pacific,Australia,Taiwan,Editorial,Coverage,63284,7063,JODI demand pull
+LNG023,PNG LNG to Osaka,Pacific,Papua New Guinea,Japan,Portfolio Data,Coverage,71535,8009,JKM/TTF price deck
+LNG024,Sakhalin to Himeji,Pacific,Russia Far East,Japan,Market Analytics,Watch,74433,8933,Baltic LNG index
+LNG025,Mozambique Area 1 to Jebel Ali,Indian Ocean,East Africa,Middle East,Portfolio Data,Coverage,75011,9713,broker fixture sheet
+LNG026,Egypt Idku to Rovigo,Mediterranean,Egypt,Italy,Editorial,Coverage,86027,10434,AIS position feed
+LNG027,Algeria Arzew to Cartagena,Mediterranean,Algeria,Spain,Market Analytics,Coverage,84745,4072,port lineup
+LNG028,US Gulf reload to Bahia Blanca,Atlantic,US Gulf,Argentina,Portfolio Data,Watch,63701,4460,JODI demand pull
+LNG029,Qatar Ras Laffan to Kuwait Mina,Middle East,Qatar,Kuwait,Editorial,Coverage,66503,5664,JKM/TTF price deck
+LNG030,Gladstone to Jiangsu Rudong,Pacific,Australia,China,Portfolio Data,Core,71825,6355,Baltic LNG index
+LNG031,Sabine Pass to Tianjin,Pacific,US Gulf,China,Market Analytics,Core,73250,7240,broker fixture sheet
+LNG032,Corpus Christi to Pyeongtaek,Pacific,US Gulf,Korea,Editorial,Core,75439,7723,AIS position feed
+LNG033,Cove Point to Dunkerque,Atlantic,US East Coast,Europe,Portfolio Data,Coverage,82233,8915,port lineup
+LNG034,Qatar Ras Laffan to Milford Haven,Middle East,Qatar,UK,Market Analytics,Core,87441,9380,JODI demand pull
+LNG035,Bintulu to Map Ta Phut,Pacific,Malaysia,Thailand,Editorial,Coverage,61314,10603,JKM/TTF price deck
+LNG036,Gorgon to Singapore SLNG,Pacific,Australia,Singapore,Portfolio Data,Watch,63354,3794,Baltic LNG index

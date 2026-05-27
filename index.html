@@ -4,51 +4,135 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>LNG Shipping Market Data Automation Workbench</title>
+  <link rel="icon" href="data:,">
   <link rel="stylesheet" href="src/styles.css">
 </head>
-<body style="--accent:#4f46e5;--bg:#f4f5ff">
-  <main class="shell">
-    <header class="hero">
+<body>
+  <main class="app-shell">
+    <header class="topbar">
       <div>
-        <p class="eyebrow">Workbench / LNG shipping market data automation, Tableau products, and client reporting</p>
+        <p class="eyebrow">LNG market data operations</p>
         <h1>LNG Shipping Market Data Automation Workbench</h1>
+        <p class="dek">Route-level validation, daily market report readiness, Tableau subscription health, and SQL/Python automation queue.</p>
       </div>
-      <aside>
-        <b>Purpose</b>
-        <span>Turn messy shipping route-level signals into a ranked operating artifact with recommendations a stakeholder can act on.</span>
-      </aside>
+      <div class="role-fit" aria-label="Role alignment">
+        <span>SQL</span>
+        <span>Python</span>
+        <span>Tableau</span>
+        <span>LNG</span>
+      </div>
     </header>
-    <section class="metrics">
-      <article><span>Modeled rows</span><strong>6.0K+</strong><em>source-style</em></article>
-      <article><span>Ranked queue</span><strong>25</strong><em>shipping routes</em></article>
-      <article><span>Action pool</span><strong>220</strong><em>candidates</em></article>
-      <article><span>Review time</span><strong>-6 hrs</strong><em>weekly</em></article>
-    </section>
-    <section class="main-grid">
-      <article class="panel lead">
-        <p class="eyebrow">Semantic model</p>
-        <h2>Priority queue</h2>
-        <table>
-          <thead><tr><th>shipping route</th><th>Signal</th><th>Risk</th><th>Next move</th></tr></thead>
-          <tbody>
-            <tr><td>Segment A</td><td>Source validation</td><td>High</td><td>Escalate with source check</td></tr>
-            <tr><td>Segment B</td><td>Self-service readiness</td><td>Medium</td><td>Test with clear owner</td></tr>
-            <tr><td>Segment C</td><td>Quality gap</td><td>Watch</td><td>Document metric definition</td></tr>
-          </tbody>
-        </table>
-      </article>
-      <article class="panel narrative">
-        <p class="eyebrow">What the analysis says</p>
-        <h2>Recommendations over screenshots</h2>
-        <p>The artifact is built around decisions, not dashboard decoration: each source table feeds a ranked queue, and each queue item resolves into a recommendation.</p>
-        <p>The strongest opportunities appear where performance upside, measurement quality, and operating readiness overlap.</p>
-      </article>
-    </section>
-    <section class="recommendations">
-      <article><b>01</b><h3>Validate</h3><p>Confirm source definitions before scaling the insight into recurring reporting.</p></article>
-      <article><b>02</b><h3>Prioritize</h3><p>Move the highest-value shipping route segment into the next operating review.</p></article>
-      <article><b>03</b><h3>Automate</h3><p>Convert the queue into a stakeholder-ready digest for repeated decisions.</p></article>
+
+    <section class="kpi-grid" id="kpiGrid" aria-label="Portfolio summary"></section>
+
+    <section class="workbench">
+      <aside class="control-rail" aria-label="Workbench controls">
+        <label for="basinFilter">Basin</label>
+        <select id="basinFilter"></select>
+        <label for="ownerFilter">Owner</label>
+        <select id="ownerFilter"></select>
+        <div class="rail-stat">
+          <span>Top route</span>
+          <strong id="topRouteName">Loading</strong>
+        </div>
+        <div class="rail-stat">
+          <span>Primary gap</span>
+          <strong id="topRouteGap">Loading</strong>
+        </div>
+      </aside>
+
+      <section class="workspace">
+        <nav class="tabbar" aria-label="Dashboard views">
+          <button class="active" data-view="priority" type="button">Priority</button>
+          <button data-view="validation" type="button">Validation</button>
+          <button data-view="tableau" type="button">Tableau</button>
+          <button data-view="report" type="button">Daily report</button>
+          <button data-view="basin" type="button">Basin</button>
+        </nav>
+
+        <section class="view active" id="priorityView" aria-label="Priority queue">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Ranked database queue</p>
+              <h2>Routes needing analyst attention</h2>
+            </div>
+            <span id="queueCount" class="count-pill">0 routes</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Rank</th>
+                  <th>Route</th>
+                  <th>Readiness</th>
+                  <th>Validation</th>
+                  <th>Tableau</th>
+                  <th>Gap</th>
+                  <th>Score</th>
+                </tr>
+              </thead>
+              <tbody id="priorityRows"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="view" id="validationView" aria-label="Validation queue">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Data cleaning and validation</p>
+              <h2>Source records to reconcile before publishing</h2>
+            </div>
+          </div>
+          <div class="action-list" id="validationCards"></div>
+        </section>
+
+        <section class="view" id="tableauView" aria-label="Tableau subscription health">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Subscription products</p>
+              <h2>Extract latency and report readiness</h2>
+            </div>
+          </div>
+          <div class="health-grid" id="tableauCards"></div>
+        </section>
+
+        <section class="view" id="reportView" aria-label="Daily market report">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Daily LNG shipping report</p>
+              <h2>Latest routes by market movement</h2>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Route</th>
+                  <th>Rate/day</th>
+                  <th>Netback</th>
+                  <th>Cargoes</th>
+                  <th>Move</th>
+                  <th>Ready</th>
+                </tr>
+              </thead>
+              <tbody id="reportRows"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="view" id="basinView" aria-label="Basin rollup">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Basin rollup</p>
+              <h2>Market coverage and quality pressure</h2>
+            </div>
+          </div>
+          <div class="basin-grid" id="basinCards"></div>
+        </section>
+      </section>
     </section>
   </main>
+
+  <script type="module" src="src/app.js"></script>
 </body>
 </html>
